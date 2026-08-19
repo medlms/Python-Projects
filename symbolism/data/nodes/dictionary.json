@@ -1,28 +1,272 @@
 [
-  {"id":"symbol.serpent","kind":"symbol","name":"Serpent","glyph":"🜏","tradition":"Near-universal","summary":"Renewal, danger, wisdom, and the ground.","body":"The snake sheds its skin and appears to be reborn, moves without limbs, and kills without warning - which is why almost every culture has found it significant and almost none agree on what it signifies.\n\nIn Genesis it is the tempter; in the Greek asklepion it is the healer, and it remains on the medical staff. In India, kundalini coiled at the base of the spine. In Mesoamerica, feathered and divine. The one constant is that the serpent belongs to the earth and knows something the upper world does not.","data":{"keywords":"snake naga cobra viper adder asp"}},
-  {"id":"symbol.tree","kind":"symbol","name":"Tree","tradition":"Near-universal","summary":"The axis joining under, middle and upper worlds.","body":"A tree stands in the visible world with its roots in the dark and its crown in the light, which makes it the readiest available image of a connection between the levels of the cosmos.\n\nYggdrasil binds the nine worlds; the Tree of Life structures the Kabbalah; the Bodhi tree marks the place of awakening. The world-tree and the world-mountain are usually the same idea in different terrain.","data":{"keywords":"forest wood yggdrasil axis mundi branches roots"}},
-  {"id":"symbol.mirror","kind":"symbol","name":"Mirror","tradition":"Various","summary":"Truth, vanity, and the doubled self.","body":"A mirror shows what is there and reverses it, which is why it stands at once for honest self-knowledge and for illusion. Used for scrying across Europe and the Near East; covered in the house of the dead in many folk traditions, so the soul is not caught or the mourners not doubled.","data":{"keywords":"reflection glass scrying speculum"}},
-  {"id":"symbol.key","kind":"symbol","name":"Key","glyph":"🗝","tradition":"Various","summary":"Access, secrecy, and the authority to open.","body":"A key means that a boundary exists and that someone controls it. Hecate carries keys as mistress of the crossroads; Janus and later Peter hold them as gatekeepers. In dream material a key usually concerns permission rather than knowledge.","data":{"keywords":"lock door open gate unlock"}},
-  {"id":"symbol.raven","kind":"symbol","name":"Raven","tradition":"Norse / Celtic / Native American","summary":"Intelligence, prophecy, and the battlefield.","body":"Ravens follow armies and eat the dead, which earned them their association with prophecy and doom in Europe: Odin's Huginn and Muninn, thought and memory, fly out each day and report back. The Morrigan appears as a crow over battle.\n\nIn Pacific Northwest traditions the Raven is instead a creator and a thief of light - a trickster whose crimes are how the world got made.","data":{"keywords":"crow corvid bird black huginn muninn"}},
-  {"id":"symbol.owl","kind":"symbol","name":"Owl","tradition":"Various","summary":"Sight in the dark, and the announcement of death.","body":"Sacred to Athena and so an emblem of wisdom in the European inheritance. Across much of Africa, Mesoamerica and parts of Asia the same silent night-flight reads instead as witchcraft or as an omen of a death in the house. A good test case for anyone tempted to treat animal symbolism as universal.","data":{"keywords":"bird night athena strix omen"}},
-  {"id":"symbol.wolf","kind":"symbol","name":"Wolf","tradition":"Various","summary":"The pack, the wild, and the appetite outside the walls.","body":"The wolf is what the settlement is defended against and what the warrior aspires to. Rome was founded by wolf-suckled twins; Fenrir will swallow the sun; the Norse berserkr wore the skin. Where dogs mark the domestic, wolves mark its boundary.","data":{"keywords":"fenrir lycanthrope werewolf pack hunt"}},
-  {"id":"symbol.moth","kind":"symbol","name":"Moth","tradition":"Various","summary":"Attraction to what destroys, and the soul in flight.","body":"The moth at the candle is the standard Persian and later European image of a love that consumes the lover. Elsewhere the moth carries the soul of the dead - the death's-head hawkmoth especially - and its arrival indoors is read as a visit."},
-  {"id":"symbol.spiral","kind":"symbol","name":"Spiral","tradition":"Neolithic onward","summary":"Return that does not repeat.","body":"Among the oldest carved symbols in the world, at Newgrange and on megalithic kerbstones five thousand years old, with no surviving explanation. A spiral goes round and also travels, which is why it is read for cycles, growth and journeys inward or outward. Its meaning is genuinely unknown; what it suggests is not.","data":{"keywords":"helix coil triskelion newgrange"}},
-  {"id":"symbol.labyrinth","kind":"symbol","name":"Labyrinth","tradition":"Cretan / Christian","summary":"A single path that cannot be shortened.","body":"Distinct from a maze: the classical labyrinth has no branches and no wrong turns, only length. You cannot get lost, you can only fail to continue. Laid into the floor at Chartres for pilgrims who could not reach Jerusalem, and carved on Cretan coins two thousand years earlier.","data":{"keywords":"maze minotaur chartres crete path"}},
-  {"id":"symbol.egg","kind":"symbol","name":"Egg","tradition":"Near-universal","summary":"Potential, enclosure, and the world before it hatched.","body":"The cosmic egg appears in Orphic, Vedic, Chinese and Finnish cosmogonies independently: a sealed wholeness that must break for anything to exist. Also the plainest available image of latency - everything is already inside, and none of it is visible."},
-  {"id":"symbol.threshold","kind":"symbol","name":"Threshold","tradition":"Various","summary":"Neither inside nor out. Where the rules are suspended.","body":"Doorsteps, gates, bridges, crossroads, dusk and dawn are the classic liminal places, and folk practice everywhere treats them as both dangerous and powerful. Offerings are left at them, charms buried under them, and oaths sworn on them.","data":{"keywords":"liminal doorway gate bridge dusk"}},
-  {"id":"symbol.crossroads","kind":"symbol","name":"Crossroads","tradition":"Greek / Hoodoo / European","summary":"Choice, and the place where things are met.","body":"Sacred to Hecate, who was fed there at the new moon; the site of the bargain in Faustian legend and in African-American hoodoo, where the meeting is with a figure who teaches a skill in exchange for something. A place with no owner, which is exactly its power.","data":{"keywords":"hecate four ways bargain intersection"}},
-  {"id":"symbol.veil","kind":"symbol","name":"Veil","tradition":"Various","summary":"What conceals by being thin.","body":"A veil hides while announcing that something is hidden - the difference between a secret and a wall. The veil of Isis, which no mortal had lifted; the temple veil torn at the crucifixion; the paroketh dividing the Tree of Life."},
-  {"id":"symbol.salt-folk","kind":"symbol","name":"Salt (folk)","tradition":"Folk / Near-universal","summary":"Preservation, purity, and the line that is not crossed.","body":"Salt keeps meat from rotting, which is enough to make it the standard substance of covenant, hospitality and protection. Cast over the shoulder, poured across a threshold, sworn on in the Near East. Spilling it was unlucky long before anyone explained why.","data":{"keywords":"purification protection covenant circle"}},
-  {"id":"symbol.blood","kind":"symbol","name":"Blood","tradition":"Near-universal","summary":"Life, kinship, and the price of things.","body":"Blood is what visibly leaves a body when it dies, which makes it the universal token of life itself, of inherited relation, and of any exchange serious enough to require a cost. Its taboos are among the strongest and most widespread of any substance."},
-  {"id":"symbol.mountain","kind":"symbol","name":"Mountain","tradition":"Near-universal","summary":"The high place where the law is received.","body":"Meru, Olympus, Sinai, Kailash, Fuji. A mountain is where the human world thins into the divine one, and the standard narrative is the same everywhere: someone climbs, something is given, they come back changed and usually alone."},
-  {"id":"symbol.well","kind":"symbol","name":"Well","tradition":"Celtic / Norse / Near Eastern","summary":"A vertical opening into the world below.","body":"Wells give water and take offerings. Mimir's well under the world-tree costs Odin an eye for a drink; holy wells across Ireland and Britain are still dressed with rags. Where a spring emerges is where the underworld is closest to hand.","data":{"keywords":"spring fountain water source mimir"}},
-  {"id":"symbol.moon-image","kind":"symbol","name":"Moon (as image)","tradition":"Various","summary":"Cycle, madness, and light that is borrowed.","body":"Distinct from the planet as an astrological factor: the moon as an image carries phase and therefore time, femininity in most though by no means all traditions, and the specific idea of an illumination that is not its own. Lunacy and moonlight share a root for a reason.","data":{"keywords":"lunar crescent phase night"}},
-  {"id":"symbol.rose","kind":"symbol","name":"Rose","tradition":"European","summary":"Love, secrecy, and the flower with a defence.","body":"Venus's flower, and later the Virgin's. Sub rosa - under the rose - meant a thing said in confidence, from the rose hung over the council table. The rose and cross together name a whole tradition.","data":{"keywords":"flower rosicrucian thorn"}},
-  {"id":"symbol.pentagram","kind":"symbol","name":"Pentagram","glyph":"⛤","tradition":"Pythagorean / Ceremonial","summary":"Five points: four elements under a fifth.","body":"A Pythagorean token of recognition, a medieval emblem of the five wounds, and in ceremonial magic the sign of the elements governed by spirit. The inversion - two points up - was made to mean its opposite only in the nineteenth century, largely by Eliphas Levi; before that the orientation carried no such freight.","data":{"keywords":"star five points pentacle levi"}},
-  {"id":"symbol.hexagram-figure","kind":"symbol","name":"Hexagram (figure)","glyph":"✡","tradition":"Various","summary":"Two triangles interlocked: as above, so below.","body":"Fire and water, or ascending and descending, held in one figure. Used as a decorative and protective motif across the Near East for centuries before it became specifically the Star of David, and in Western magic as the sign of the planets against the pentagram's elements.","data":{"keywords":"star david seal solomon six points shatkona"}},
-  {"id":"symbol.eye","kind":"symbol","name":"Eye","glyph":"◉","tradition":"Near-universal","summary":"Sight, protection, and the attention of something larger.","body":"The Eye of Horus for healing and wholeness, the nazar against the envious look, the eye in the triangle for providence. The near-universal idea is that seeing is itself an act with force - which is why the defence against a malicious gaze is another eye.","data":{"keywords":"nazar horus udjat evil sight"}},
-  {"id":"symbol.ladder","kind":"symbol","name":"Ladder","tradition":"Various","summary":"Ascent in discrete steps.","body":"Jacob's ladder with its traffic of angels; the seven-runged ladder of the Mithraic grades, one metal per planet. The point of a ladder rather than a slope is that the ascent is graded - you can say which rung you are on."},
-  {"id":"symbol.bee","kind":"symbol","name":"Bee","tradition":"Egyptian / Greek / European","summary":"Order, industry, and the soul that returns.","body":"A symbol of Lower Egypt and of royal authority; the Delphic priestesses were called bees. European beekeepers 'told the bees' of a death in the family so the hive would not leave, a custom recorded into the twentieth century."},
-  {"id":"symbol.thread","kind":"symbol","name":"Thread","tradition":"Greek / Norse / Various","summary":"Fate, measured and cut.","body":"The Moirai spin, measure and cut; the Norns do the same at the root of the tree. Spinning is one of the oldest metaphors for a life because it produces something continuous from something formless, and can be stopped at any point.","data":{"keywords":"spindle fate norns moirai weave cord ariadne"}}
+ {
+  "id": "symbol.serpent",
+  "kind": "symbol",
+  "name": "Serpent",
+  "glyph": "🜏",
+  "tradition": "Near-universal",
+  "summary": "Renewal, danger, wisdom, and the ground.",
+  "body": "The snake sheds its skin and appears to be reborn, moves without limbs, and kills without warning - which is why almost every culture has found it significant and almost none agree on what it signifies.\n\nIn Genesis it is the tempter; in the Greek asklepion it is the healer, and it remains on the medical staff. In India, kundalini coiled at the base of the spine. In Mesoamerica, feathered and divine. The one constant is that the serpent belongs to the earth and knows something the upper world does not.",
+  "data": {
+   "keywords": "snake naga cobra viper adder asp"
+  }
+ },
+ {
+  "id": "symbol.tree",
+  "kind": "symbol",
+  "name": "Tree",
+  "tradition": "Near-universal",
+  "summary": "The axis joining under, middle and upper worlds.",
+  "body": "A tree stands in the visible world with its roots in the dark and its crown in the light, which makes it the readiest available image of a connection between the levels of the cosmos.\n\nYggdrasil binds the nine worlds; the Tree of Life structures the Kabbalah; the Bodhi tree marks the place of awakening. The world-tree and the world-mountain are usually the same idea in different terrain.",
+  "data": {
+   "keywords": "forest wood yggdrasil axis mundi branches roots"
+  }
+ },
+ {
+  "id": "symbol.mirror",
+  "kind": "symbol",
+  "name": "Mirror",
+  "tradition": "Various",
+  "summary": "Truth, vanity, and the doubled self.",
+  "body": "A mirror shows what is there and reverses it, which is why it stands at once for honest self-knowledge and for illusion. Used for scrying across Europe and the Near East; covered in the house of the dead in many folk traditions, so the soul is not caught or the mourners not doubled.",
+  "data": {
+   "keywords": "reflection glass scrying speculum"
+  }
+ },
+ {
+  "id": "symbol.key",
+  "kind": "symbol",
+  "name": "Key",
+  "glyph": "🗝",
+  "tradition": "Various",
+  "summary": "Access, secrecy, and the authority to open.",
+  "body": "A key means that a boundary exists and that someone controls it. Hecate carries keys as mistress of the crossroads; Janus and later Peter hold them as gatekeepers. In dream material a key usually concerns permission rather than knowledge.",
+  "data": {
+   "keywords": "lock door open gate unlock"
+  }
+ },
+ {
+  "id": "symbol.raven",
+  "kind": "symbol",
+  "name": "Raven",
+  "tradition": "Norse / Celtic / Native American",
+  "summary": "Intelligence, prophecy, and the battlefield.",
+  "body": "Ravens follow armies and eat the dead, which earned them their association with prophecy and doom in Europe: Odin's Huginn and Muninn, thought and memory, fly out each day and report back. The Morrigan appears as a crow over battle.\n\nIn Pacific Northwest traditions the Raven is instead a creator and a thief of light - a trickster whose crimes are how the world got made.",
+  "data": {
+   "keywords": "crow corvid bird black huginn muninn"
+  }
+ },
+ {
+  "id": "symbol.owl",
+  "kind": "symbol",
+  "name": "Owl",
+  "tradition": "Various",
+  "summary": "Sight in the dark, and the announcement of death.",
+  "body": "Sacred to Athena and so an emblem of wisdom in the European inheritance. Across much of Africa, Mesoamerica and parts of Asia the same silent night-flight reads instead as witchcraft or as an omen of a death in the house. A good test case for anyone tempted to treat animal symbolism as universal.",
+  "data": {
+   "keywords": "bird night athena strix omen"
+  }
+ },
+ {
+  "id": "symbol.wolf",
+  "kind": "symbol",
+  "name": "Wolf",
+  "tradition": "Various",
+  "summary": "The pack, the wild, and the appetite outside the walls.",
+  "body": "The wolf is what the settlement is defended against and what the warrior aspires to. Rome was founded by wolf-suckled twins; Fenrir will swallow the sun; the Norse berserkr wore the skin. Where dogs mark the domestic, wolves mark its boundary.",
+  "data": {
+   "keywords": "fenrir lycanthrope werewolf pack hunt"
+  }
+ },
+ {
+  "id": "symbol.moth",
+  "kind": "symbol",
+  "name": "Moth",
+  "tradition": "Various",
+  "summary": "Attraction to what destroys, and the soul in flight.",
+  "body": "The moth at the candle is the standard Persian and later European image of a love that consumes the lover. Elsewhere the moth carries the soul of the dead - the death's-head hawkmoth especially - and its arrival indoors is read as a visit."
+ },
+ {
+  "id": "symbol.spiral",
+  "kind": "symbol",
+  "name": "Spiral",
+  "tradition": "Neolithic onward",
+  "summary": "Return that does not repeat.",
+  "body": "Among the oldest carved symbols in the world, at Newgrange and on megalithic kerbstones five thousand years old, with no surviving explanation. A spiral goes round and also travels, which is why it is read for cycles, growth and journeys inward or outward. Its meaning is genuinely unknown; what it suggests is not.",
+  "data": {
+   "keywords": "helix coil triskelion newgrange"
+  }
+ },
+ {
+  "id": "symbol.labyrinth",
+  "kind": "symbol",
+  "name": "Labyrinth",
+  "tradition": "Cretan / Christian",
+  "summary": "A single path that cannot be shortened.",
+  "body": "Distinct from a maze: the classical labyrinth has no branches and no wrong turns, only length. You cannot get lost, you can only fail to continue. Laid into the floor at Chartres for pilgrims who could not reach Jerusalem, and carved on Cretan coins two thousand years earlier.",
+  "data": {
+   "keywords": "maze minotaur chartres crete path"
+  }
+ },
+ {
+  "id": "symbol.egg",
+  "kind": "symbol",
+  "name": "Egg",
+  "tradition": "Near-universal",
+  "summary": "Potential, enclosure, and the world before it hatched.",
+  "body": "The cosmic egg appears in Orphic, Vedic, Chinese and Finnish cosmogonies independently: a sealed wholeness that must break for anything to exist. Also the plainest available image of latency - everything is already inside, and none of it is visible."
+ },
+ {
+  "id": "symbol.threshold",
+  "kind": "symbol",
+  "name": "Threshold",
+  "tradition": "Various",
+  "summary": "Neither inside nor out. Where the rules are suspended.",
+  "body": "Doorsteps, gates, bridges, crossroads, dusk and dawn are the classic liminal places, and folk practice everywhere treats them as both dangerous and powerful. Offerings are left at them, charms buried under them, and oaths sworn on them.",
+  "data": {
+   "keywords": "liminal doorway lintel doorstep dusk twilight gate"
+  }
+ },
+ {
+  "id": "symbol.crossroads",
+  "kind": "symbol",
+  "name": "Crossroads",
+  "tradition": "Greek / Hoodoo / European",
+  "summary": "Choice, and the place where things are met.",
+  "body": "Sacred to Hecate, who was fed there at the new moon; the site of the bargain in Faustian legend and in African-American hoodoo, where the meeting is with a figure who teaches a skill in exchange for something. A place with no owner, which is exactly its power.",
+  "data": {
+   "keywords": "hecate four ways bargain intersection"
+  }
+ },
+ {
+  "id": "symbol.veil",
+  "kind": "symbol",
+  "name": "Veil",
+  "tradition": "Various",
+  "summary": "What conceals by being thin.",
+  "body": "A veil hides while announcing that something is hidden - the difference between a secret and a wall. The veil of Isis, which no mortal had lifted; the temple veil torn at the crucifixion; the paroketh dividing the Tree of Life."
+ },
+ {
+  "id": "symbol.salt-folk",
+  "kind": "symbol",
+  "name": "Salt (folk)",
+  "tradition": "Folk / Near-universal",
+  "summary": "Preservation, purity, and the line that is not crossed.",
+  "body": "Salt keeps meat from rotting, which is enough to make it the standard substance of covenant, hospitality and protection. Cast over the shoulder, poured across a threshold, sworn on in the Near East. Spilling it was unlucky long before anyone explained why.",
+  "data": {
+   "keywords": "purification protection covenant circle"
+  }
+ },
+ {
+  "id": "symbol.blood",
+  "kind": "symbol",
+  "name": "Blood",
+  "tradition": "Near-universal",
+  "summary": "Life, kinship, and the price of things.",
+  "body": "Blood is what visibly leaves a body when it dies, which makes it the universal token of life itself, of inherited relation, and of any exchange serious enough to require a cost. Its taboos are among the strongest and most widespread of any substance."
+ },
+ {
+  "id": "symbol.mountain",
+  "kind": "symbol",
+  "name": "Mountain",
+  "tradition": "Near-universal",
+  "summary": "The high place where the law is received.",
+  "body": "Meru, Olympus, Sinai, Kailash, Fuji. A mountain is where the human world thins into the divine one, and the standard narrative is the same everywhere: someone climbs, something is given, they come back changed and usually alone."
+ },
+ {
+  "id": "symbol.well",
+  "kind": "symbol",
+  "name": "Well",
+  "tradition": "Celtic / Norse / Near Eastern",
+  "summary": "A vertical opening into the world below.",
+  "body": "Wells give water and take offerings. Mimir's well under the world-tree costs Odin an eye for a drink; holy wells across Ireland and Britain are still dressed with rags. Where a spring emerges is where the underworld is closest to hand.",
+  "data": {
+   "keywords": "spring fountain water source mimir"
+  }
+ },
+ {
+  "id": "symbol.moon-image",
+  "kind": "symbol",
+  "name": "Moon (as image)",
+  "tradition": "Various",
+  "summary": "Cycle, madness, and light that is borrowed.",
+  "body": "Distinct from the planet as an astrological factor: the moon as an image carries phase and therefore time, femininity in most though by no means all traditions, and the specific idea of an illumination that is not its own. Lunacy and moonlight share a root for a reason.",
+  "data": {
+   "keywords": "lunar crescent phase night"
+  }
+ },
+ {
+  "id": "symbol.rose",
+  "kind": "symbol",
+  "name": "Rose",
+  "tradition": "European",
+  "summary": "Love, secrecy, and the flower with a defence.",
+  "body": "Venus's flower, and later the Virgin's. Sub rosa - under the rose - meant a thing said in confidence, from the rose hung over the council table. The rose and cross together name a whole tradition.",
+  "data": {
+   "keywords": "flower rosicrucian thorn"
+  }
+ },
+ {
+  "id": "symbol.pentagram",
+  "kind": "symbol",
+  "name": "Pentagram",
+  "glyph": "⛤",
+  "tradition": "Pythagorean / Ceremonial",
+  "summary": "Five points: four elements under a fifth.",
+  "body": "A Pythagorean token of recognition, a medieval emblem of the five wounds, and in ceremonial magic the sign of the elements governed by spirit. The inversion - two points up - was made to mean its opposite only in the nineteenth century, largely by Eliphas Levi; before that the orientation carried no such freight.",
+  "data": {
+   "keywords": "pentacle levi fivefold"
+  }
+ },
+ {
+  "id": "symbol.hexagram-figure",
+  "kind": "symbol",
+  "name": "Hexagram (figure)",
+  "glyph": "✡",
+  "tradition": "Various",
+  "summary": "Two triangles interlocked: as above, so below.",
+  "body": "Fire and water, or ascending and descending, held in one figure. Used as a decorative and protective motif across the Near East for centuries before it became specifically the Star of David, and in Western magic as the sign of the planets against the pentagram's elements.",
+  "data": {
+   "keywords": "seal solomon shatkona magendavid interlocked triangles"
+  }
+ },
+ {
+  "id": "symbol.eye",
+  "kind": "symbol",
+  "name": "Eye",
+  "glyph": "◉",
+  "tradition": "Near-universal",
+  "summary": "Sight, protection, and the attention of something larger.",
+  "body": "The Eye of Horus for healing and wholeness, the nazar against the envious look, the eye in the triangle for providence. The near-universal idea is that seeing is itself an act with force - which is why the defence against a malicious gaze is another eye.",
+  "data": {
+   "keywords": "nazar horus udjat apotropaic"
+  }
+ },
+ {
+  "id": "symbol.ladder",
+  "kind": "symbol",
+  "name": "Ladder",
+  "tradition": "Various",
+  "summary": "Ascent in discrete steps.",
+  "body": "Jacob's ladder with its traffic of angels; the seven-runged ladder of the Mithraic grades, one metal per planet. The point of a ladder rather than a slope is that the ascent is graded - you can say which rung you are on."
+ },
+ {
+  "id": "symbol.bee",
+  "kind": "symbol",
+  "name": "Bee",
+  "tradition": "Egyptian / Greek / European",
+  "summary": "Order, industry, and the soul that returns.",
+  "body": "A symbol of Lower Egypt and of royal authority; the Delphic priestesses were called bees. European beekeepers 'told the bees' of a death in the family so the hive would not leave, a custom recorded into the twentieth century."
+ },
+ {
+  "id": "symbol.thread",
+  "kind": "symbol",
+  "name": "Thread",
+  "tradition": "Greek / Norse / Various",
+  "summary": "Fate, measured and cut.",
+  "body": "The Moirai spin, measure and cut; the Norns do the same at the root of the tree. Spinning is one of the oldest metaphors for a life because it produces something continuous from something formless, and can be stopped at any point.",
+  "data": {
+   "keywords": "spindle fate norns moirai weave cord ariadne"
+  }
+ }
 ]

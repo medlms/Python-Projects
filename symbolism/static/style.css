@@ -512,3 +512,19 @@ ul.shared strong {
   font-weight: 400;
 }
 .daily-glyph { font-variant-numeric: tabular-nums; }
+
+/* --- journal ------------------------------------------------------------ */
+
+.chip-count {
+  margin-left: 2px;
+  padding: 1px 7px;
+  background: var(--gold-dim);
+  color: var(--ground);
+  border-radius: 999px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+form.stack.inline { margin: 26px 0 8px; }
+form.stack.inline .row > div:last-child button { margin-top: 0; }
+button.danger { border-color: var(--line); color: var(--ink-faint); }
+button.danger:hover { background: #5a2020; border-color: #7a3030; color: var(--ink); }
