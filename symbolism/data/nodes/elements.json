@@ -1,0 +1,32 @@
+[
+  {
+    "id": "element.fire", "kind": "element", "name": "Fire", "glyph": "🜂", "sort": 1,
+    "tradition": "Greek / Hermetic",
+    "summary": "Hot and dry. Will, energy, and consumption.",
+    "body": "Fire rises, transforms whatever it touches, and cannot be held. It stands for will, desire, inspiration and destruction - the active principle that changes states rather than occupying them.\n\nIn the four-element scheme it is hot and dry, opposed to Water. Its instrument in ceremonial magic is the wand."
+  },
+  {
+    "id": "element.water", "kind": "element", "name": "Water", "glyph": "🜄", "sort": 2,
+    "tradition": "Greek / Hermetic",
+    "summary": "Cold and moist. Feeling, memory, and the taking of shape.",
+    "body": "Water descends, fills whatever contains it, and dissolves. It stands for emotion, intuition, memory, the unconscious and purification.\n\nCold and moist, opposed to Fire. Its instrument is the cup, and the cup is significant: water is defined by what holds it."
+  },
+  {
+    "id": "element.air", "kind": "element", "name": "Air", "glyph": "🜁", "sort": 3,
+    "tradition": "Greek / Hermetic",
+    "summary": "Hot and moist. Thought, speech, and the space between.",
+    "body": "Air is the medium: invisible, everywhere, carrying sound and breath. It stands for intellect, communication, abstraction and the making of distinctions.\n\nHot and moist, opposed to Earth. Its instrument is the sword or dagger - the tool that divides, as thought divides."
+  },
+  {
+    "id": "element.earth", "kind": "element", "name": "Earth", "glyph": "🜃", "sort": 4,
+    "tradition": "Greek / Hermetic",
+    "summary": "Cold and dry. Body, substance, and what remains.",
+    "body": "Earth holds, endures and returns. It stands for the material world, the body, wealth, patience and manifestation - whatever has finally taken a form that persists.\n\nCold and dry, opposed to Air. Its instrument is the pentacle or disc."
+  },
+  {
+    "id": "element.spirit", "kind": "element", "name": "Spirit", "glyph": "🜀", "sort": 5,
+    "tradition": "Hermetic (quintessence)",
+    "summary": "The fifth thing, from which the other four are drawn.",
+    "body": "The quintessence or aether: not a fifth substance alongside the four but the unity they divide out of. Aristotle gave it to the incorruptible heavens; the alchemists sought it as the extracted essence of a body, the thing left when everything accidental is burned away.\n\nIn the pentagram it is the upper point."
+  }
+]

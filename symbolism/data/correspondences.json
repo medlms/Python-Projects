@@ -1,0 +1,182 @@
+[
+  {
+    "source": "agrippa", "relation": "rules",
+    "note": "The seven planets and their metals - the oldest and most stable table in the Western tradition.",
+    "links": {
+      "planet.sun": ["metal.gold"], "planet.moon": ["metal.silver"],
+      "planet.mercury": ["metal.quicksilver"], "planet.venus": ["metal.copper"],
+      "planet.mars": ["metal.iron"], "planet.jupiter": ["metal.tin"],
+      "planet.saturn": ["metal.lead"]
+    }
+  },
+  {
+    "source": "agrippa", "relation": "rules",
+    "note": "The planetary week, still visible in the Romance languages.",
+    "links": {
+      "planet.sun": ["day.sunday"], "planet.moon": ["day.monday"],
+      "planet.mars": ["day.tuesday"], "planet.mercury": ["day.wednesday"],
+      "planet.jupiter": ["day.thursday"], "planet.venus": ["day.friday"],
+      "planet.saturn": ["day.saturday"]
+    }
+  },
+  {
+    "source": "ptolemy", "relation": "rules",
+    "note": "Classical domicile rulerships. Each planet but the lights takes two signs.",
+    "links": {
+      "planet.sun": ["sign.leo"], "planet.moon": ["sign.cancer"],
+      "planet.mercury": ["sign.gemini", "sign.virgo"],
+      "planet.venus": ["sign.taurus", "sign.libra"],
+      "planet.mars": ["sign.aries", "sign.scorpio"],
+      "planet.jupiter": ["sign.sagittarius", "sign.pisces"],
+      "planet.saturn": ["sign.capricorn", "sign.aquarius"]
+    }
+  },
+  {
+    "source": "modern-astrology", "relation": "rules",
+    "note": "Modern reassignments made after each discovery. They displace, rather than replace, the classical rulers above - which is why several signs now show two.",
+    "links": {
+      "planet.uranus": ["sign.aquarius"], "planet.neptune": ["sign.pisces"],
+      "planet.pluto": ["sign.scorpio"]
+    }
+  },
+  {
+    "source": "ptolemy", "relation": "corresponds",
+    "note": "The four triplicities.",
+    "links": {
+      "element.fire": ["sign.aries", "sign.leo", "sign.sagittarius"],
+      "element.earth": ["sign.taurus", "sign.virgo", "sign.capricorn"],
+      "element.air": ["sign.gemini", "sign.libra", "sign.aquarius"],
+      "element.water": ["sign.cancer", "sign.scorpio", "sign.pisces"]
+    }
+  },
+  {
+    "source": "gd", "relation": "corresponds",
+    "note": "Elemental quarters as used in the lesser banishing ritual. A northern-hemisphere scheme.",
+    "links": {
+      "element.air": ["direction.east"], "element.fire": ["direction.south"],
+      "element.water": ["direction.west"], "element.earth": ["direction.north"]
+    }
+  },
+  {
+    "source": "gd", "relation": "corresponds",
+    "note": "The planetary spheres of the sephiroth.",
+    "links": {
+      "sephira.binah": ["planet.saturn"], "sephira.chesed": ["planet.jupiter"],
+      "sephira.geburah": ["planet.mars"], "sephira.tiphareth": ["planet.sun"],
+      "sephira.netzach": ["planet.venus"], "sephira.hod": ["planet.mercury"],
+      "sephira.yesod": ["planet.moon"],
+      "sephira.malkuth": ["element.earth", "element.air", "element.fire", "element.water"]
+    }
+  },
+  {
+    "source": "sepher-yetzirah", "relation": "corresponds",
+    "note": "The three mother letters. On these all recensions agree.",
+    "links": {
+      "letter.aleph": ["element.air"], "letter.mem": ["element.water"],
+      "letter.shin": ["element.fire"]
+    }
+  },
+  {
+    "source": "sepher-yetzirah", "relation": "corresponds",
+    "note": "The twelve simple letters and the signs, in the order of the Hebrew alphabet.",
+    "links": {
+      "letter.heh": ["sign.aries"], "letter.vav": ["sign.taurus"],
+      "letter.zayin": ["sign.gemini"], "letter.cheth": ["sign.cancer"],
+      "letter.teth": ["sign.leo"], "letter.yod": ["sign.virgo"],
+      "letter.lamed": ["sign.libra"], "letter.nun": ["sign.scorpio"],
+      "letter.samekh": ["sign.sagittarius"], "letter.ayin": ["sign.capricorn"],
+      "letter.tzaddi": ["sign.aquarius"], "letter.qoph": ["sign.pisces"]
+    }
+  },
+  {
+    "source": "gd", "relation": "corresponds",
+    "note": "The seven double letters and the planets, in the Golden Dawn's order. Compare the Gra recension below - they do not agree, and every tarot attribution downstream depends on which you take.",
+    "links": {
+      "letter.beth": ["planet.mercury"], "letter.gimel": ["planet.moon"],
+      "letter.daleth": ["planet.venus"], "letter.kaph": ["planet.jupiter"],
+      "letter.peh": ["planet.mars"], "letter.resh": ["planet.sun"],
+      "letter.tav": ["planet.saturn"]
+    }
+  },
+  {
+    "source": "sepher-yetzirah", "relation": "corresponds",
+    "note": "The same seven doubles in the Gra recension, which runs the planets in Chaldean order from Saturn. Directly contradicts the Golden Dawn table.",
+    "links": {
+      "letter.beth": ["planet.saturn"], "letter.gimel": ["planet.jupiter"],
+      "letter.daleth": ["planet.mars"], "letter.kaph": ["planet.sun"],
+      "letter.peh": ["planet.venus"], "letter.resh": ["planet.mercury"],
+      "letter.tav": ["planet.moon"]
+    }
+  },
+  {
+    "source": "777", "relation": "corresponds",
+    "note": "Planetary colours, Queen scale.",
+    "links": {
+      "planet.saturn": ["colour.black"], "planet.jupiter": ["colour.blue"],
+      "planet.mars": ["colour.red"], "planet.sun": ["colour.yellow"],
+      "planet.venus": ["colour.green"], "planet.moon": ["colour.white"],
+      "planet.mercury": ["colour.purple"]
+    }
+  },
+  {
+    "source": "folk", "relation": "corresponds",
+    "note": "Colours of the alchemical stages, taken from the stage names themselves.",
+    "links": {
+      "alchemy.nigredo": ["colour.black", "planet.saturn", "metal.lead"],
+      "alchemy.albedo": ["colour.white", "planet.moon", "metal.silver"],
+      "alchemy.citrinitas": ["colour.yellow"],
+      "alchemy.rubedo": ["colour.red", "planet.sun", "metal.gold"]
+    }
+  },
+  {
+    "source": "paracelsus", "relation": "corresponds",
+    "note": "The tria prima and their elemental character.",
+    "links": {
+      "alchemy.salt": ["element.earth"], "alchemy.sulphur": ["element.fire"],
+      "alchemy.mercury-principle": ["element.air", "planet.mercury"]
+    }
+  },
+  {
+    "source": "culpeper", "relation": "rules",
+    "note": "Planetary rulerships of plants, from the Complete Herbal.",
+    "links": {
+      "planet.sun": ["herb.st-johns-wort", "herb.chamomile"],
+      "planet.mercury": ["herb.lavender", "herb.fennel"],
+      "planet.venus": ["herb.rose-herb", "herb.yarrow", "herb.vervain", "herb.mugwort"],
+      "planet.mars": ["herb.nettle", "herb.wormwood", "herb.basil"],
+      "planet.jupiter": ["herb.sage"],
+      "planet.saturn": ["herb.comfrey", "herb.henbane"]
+    }
+  },
+  {
+    "source": "folk", "relation": "corresponds",
+    "note": "Readings widely current but without a single traceable origin. Treat as contemporary usage, not as inherited doctrine.",
+    "links": {
+      "symbol.serpent": ["planet.mercury", "letter.teth", "alchemy.ouroboros", "element.earth"],
+      "symbol.rose": ["planet.venus", "colour.red", "herb.rose-herb"],
+      "symbol.raven": ["planet.saturn", "colour.black"],
+      "symbol.wolf": ["planet.mars"],
+      "symbol.owl": ["planet.saturn", "sign.capricorn"],
+      "symbol.mirror": ["planet.moon", "metal.silver", "element.water"],
+      "symbol.moon-image": ["planet.moon", "metal.silver", "sephira.yesod"],
+      "symbol.blood": ["planet.mars", "colour.red", "metal.iron"],
+      "symbol.mountain": ["element.earth", "planet.saturn"],
+      "symbol.well": ["element.water", "planet.moon"],
+      "symbol.tree": ["sephira.malkuth", "element.earth"],
+      "symbol.egg": ["element.spirit"],
+      "symbol.spiral": ["planet.moon"],
+      "symbol.salt-folk": ["alchemy.salt", "element.earth"],
+      "symbol.crossroads": ["symbol.threshold", "planet.mercury"],
+      "symbol.key": ["planet.mercury", "symbol.threshold"],
+      "symbol.thread": ["planet.saturn", "sign.virgo"],
+      "symbol.bee": ["planet.venus", "colour.yellow"],
+      "symbol.eye": ["planet.sun"],
+      "symbol.ladder": ["symbol.tree", "sephira.malkuth"],
+      "symbol.pentagram": ["element.spirit", "element.fire", "element.water", "element.air", "element.earth"],
+      "symbol.hexagram-figure": ["element.fire", "element.water"],
+      "symbol.labyrinth": ["symbol.spiral", "symbol.threshold"],
+      "symbol.veil": ["sephira.daath"],
+      "symbol.moth": ["planet.moon", "element.fire"]
+    }
+  }
+]

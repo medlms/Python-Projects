@@ -1,0 +1,93 @@
+[
+  {
+    "id": "agrippa",
+    "title": "Three Books of Occult Philosophy",
+    "author": "Heinrich Cornelius Agrippa",
+    "year": "1533",
+    "note": "The great Renaissance compendium of natural, celestial and ceremonial magic. Most later European correspondence tables descend from it."
+  },
+  {
+    "id": "picatrix",
+    "title": "Picatrix (Ghayat al-Hakim)",
+    "author": "attributed to al-Majriti",
+    "year": "c. 1000",
+    "note": "Arabic astrological magic, translated into Latin in 1256. A principal source for planetary imagery and talismanic timing."
+  },
+  {
+    "id": "gd",
+    "title": "The Golden Dawn",
+    "author": "Israel Regardie (ed.), from the Hermetic Order of the Golden Dawn",
+    "year": "1937",
+    "note": "The nineteenth-century synthesis that welded tarot, Kabbalah, astrology and the elements into one scheme. Enormously influential and highly synthetic."
+  },
+  {
+    "id": "777",
+    "title": "Liber 777",
+    "author": "Aleister Crowley",
+    "year": "1909",
+    "note": "Tabulated Golden Dawn correspondences across dozens of columns. Convenient, confident, and not always in agreement with its own sources."
+  },
+  {
+    "id": "culpeper",
+    "title": "The Complete Herbal",
+    "author": "Nicholas Culpeper",
+    "year": "1653",
+    "note": "Assigns a planetary ruler to every plant in the English pharmacopoeia. The basis of most planetary herbalism in English."
+  },
+  {
+    "id": "paracelsus",
+    "title": "Alchemical and medical writings",
+    "author": "Paracelsus (Theophrastus von Hohenheim)",
+    "year": "c. 1530",
+    "note": "Source of the tria prima - salt, sulphur, mercury - and of the doctrine of signatures."
+  },
+  {
+    "id": "ptolemy",
+    "title": "Tetrabiblos",
+    "author": "Claudius Ptolemy",
+    "year": "c. 150",
+    "note": "The foundational text of Western astrology: rulerships, dignities, and the qualities of the signs."
+  },
+  {
+    "id": "sepher-yetzirah",
+    "title": "Sepher Yetzirah (Book of Formation)",
+    "author": "anonymous",
+    "year": "c. 200-600",
+    "note": "Assigns the twenty-two Hebrew letters to elements, planets and zodiac signs, and names the thirty-two paths of wisdom."
+  },
+  {
+    "id": "wilhelm",
+    "title": "The I Ching, or Book of Changes",
+    "author": "Richard Wilhelm, trans. Cary F. Baynes",
+    "year": "1950",
+    "note": "The standard Western rendering of the Zhou Yi with the Ten Wings commentary."
+  },
+  {
+    "id": "rune-poems",
+    "title": "The Old English, Norwegian and Icelandic Rune Poems",
+    "author": "anonymous",
+    "year": "c. 900-1500",
+    "note": "The only near-contemporary statements of what the rune names meant. Everything else is reconstruction."
+  },
+  {
+    "id": "waite",
+    "title": "The Pictorial Key to the Tarot",
+    "author": "Arthur Edward Waite",
+    "year": "1911",
+    "note": "The companion to the Rider-Waite-Smith deck, the images most people now mean by 'tarot'."
+  },
+  {
+    "id": "folk",
+    "title": "Common folk tradition",
+    "author": "unattributed",
+    "year": "various",
+    "note": "Widely repeated associations with no single traceable origin. Included because they are current, not because they are old."
+  },
+  {
+    "id": "modern-astrology",
+    "title": "Modern astrological consensus",
+    "author": "various, post-1781",
+    "year": "19th-20th c.",
+    "note": "Rulerships assigned to Uranus, Neptune and Pluto after their discovery. Widely used, but recent, and rejected by traditional practitioners who keep the seven."
+  }
+]

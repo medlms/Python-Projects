@@ -1,0 +1,62 @@
+[
+  {
+    "id": "planet.sun", "kind": "planet", "name": "Sun", "glyph": "☉", "sort": 1,
+    "tradition": "Hellenistic / Hermetic",
+    "summary": "The centre, the self, the visible source of life.",
+    "body": "The Sun is the light by which everything else is seen, and so it stands for whatever in a person or a situation is central and self-evident. In classical astrology it governs vitality, the heart, kingship and the father. Alchemically it is gold, the incorruptible metal that neither rusts nor tarnishes, and the goal of the work.\n\nIts weakness is the weakness of any centre: it can only illuminate, never receive. The Sun cannot see what stands behind it."
+  },
+  {
+    "id": "planet.moon", "kind": "planet", "name": "Moon", "glyph": "☽", "sort": 2,
+    "tradition": "Hellenistic / Hermetic",
+    "summary": "Reflection, tides, the body, and everything that changes shape.",
+    "body": "The Moon has no light of its own; it governs what is received, reflected and cyclical. Classically it rules the body as distinct from the spirit, the mother, memory, dreams, the sea and the ordinary mind that responds rather than initiates.\n\nBecause it moves faster than any other visible body and changes appearance nightly, it is the natural emblem of mutability. Silver is its metal: bright, but tarnishing."
+  },
+  {
+    "id": "planet.mercury", "kind": "planet", "name": "Mercury", "glyph": "☿", "sort": 3,
+    "tradition": "Hellenistic / Hermetic",
+    "summary": "Speech, exchange, cunning, and the crossing of boundaries.",
+    "body": "Mercury is the messenger, and a messenger is by definition something that belongs on neither side of the exchange. He rules language, commerce, theft, travel, translation and every skill that consists in moving something from one place or form to another.\n\nAlchemically, quicksilver is the substance that will not stay put: liquid but a metal, dissolving gold, escaping the hand. Hermes Trismegistus, from whom the whole hermetic tradition takes its name, is this planet made into an author."
+  },
+  {
+    "id": "planet.venus", "kind": "planet", "name": "Venus", "glyph": "♀", "sort": 4,
+    "tradition": "Hellenistic / Hermetic",
+    "summary": "Attraction, union, beauty, and the pull of things toward each other.",
+    "body": "Venus governs whatever draws two things together and holds them there: love, art, ornament, harmony, fertility, peace. In classical terms she is the lesser benefic, gentler and more personal than Jupiter.\n\nHer metal is copper, which takes a high polish and then goes green. The morning and evening star are the same body, and the tradition never entirely stopped finding that significant."
+  },
+  {
+    "id": "planet.mars", "kind": "planet", "name": "Mars", "glyph": "♂", "sort": 5,
+    "tradition": "Hellenistic / Hermetic",
+    "summary": "Severance, force, heat, and the will to cut.",
+    "body": "Mars is the principle of division and assertion: war, surgery, iron, fever, courage, anger. Where Venus joins, Mars separates, and the tradition is clear that both operations are necessary and neither is good or evil in itself.\n\nHe is the lesser malefic, and the classical remedy for an afflicted Mars is not to suppress him but to give him something legitimate to cut. Iron is his metal, the metal of both the ploughshare and the blade."
+  },
+  {
+    "id": "planet.jupiter", "kind": "planet", "name": "Jupiter", "glyph": "♃", "sort": 6,
+    "tradition": "Hellenistic / Hermetic",
+    "summary": "Expansion, mercy, law, and increase without limit.",
+    "body": "Jupiter is the greater benefic: growth, abundance, patronage, religion, law, and the generous view of things. He rules whatever gets larger - fortune, appetite, doctrine, the liver.\n\nHis characteristic fault follows directly from his virtue. Unchecked expansion is how a benefit becomes a burden, which is why the schemes almost always pair him with Saturn."
+  },
+  {
+    "id": "planet.saturn", "kind": "planet", "name": "Saturn", "glyph": "♄", "sort": 7,
+    "tradition": "Hellenistic / Hermetic",
+    "summary": "Limit, time, weight, and the boundary that gives a thing its shape.",
+    "body": "Saturn is the outermost of the visible planets and therefore the edge of the ordered world: time, death, old age, stone, bone, poverty, endurance, and every kind of restriction. Classically the greater malefic.\n\nBut a limit is also a definition. Saturn rules agriculture as much as decay, and the alchemists began the work in lead and in blackness because nothing can be made until something has first been reduced. Both the sickle and the scythe are his."
+  },
+  {
+    "id": "planet.uranus", "kind": "planet", "name": "Uranus", "glyph": "♅", "sort": 8,
+    "tradition": "Modern (post-1781)",
+    "summary": "Rupture, invention, and the sudden break with what came before.",
+    "body": "Discovered in 1781, Uranus has no place in the classical scheme and was assigned meanings by analogy with the age that found it: revolution, electricity, invention, sudden reversal, the eccentric and the collective.\n\nWorth treating differently from the seven. Correspondences for the modern planets are barely two centuries old and were largely assigned rather than inherited."
+  },
+  {
+    "id": "planet.neptune", "kind": "planet", "name": "Neptune", "glyph": "♆", "sort": 9,
+    "tradition": "Modern (post-1846)",
+    "summary": "Dissolution, mist, longing, and the loss of edges.",
+    "body": "Assigned to the sea, to fog, to intoxication, mysticism, film, deception and compassion - everything in which the boundary between one thing and another softens. The modern counterweight to Saturn."
+  },
+  {
+    "id": "planet.pluto", "kind": "planet", "name": "Pluto", "glyph": "♇", "sort": 10,
+    "tradition": "Modern (post-1930)",
+    "summary": "Buried power, compulsion, and what returns transformed.",
+    "body": "Given the underworld: death and regeneration, obsession, hidden wealth, the psychoanalytic unconscious, and power exercised out of sight. Reclassified as a dwarf planet in 2006, which astrologers almost universally ignored."
+  }
+]
