@@ -1,0 +1,41 @@
+{
+  "note": "The twenty-two paths of the Tree of Life in the Golden Dawn arrangement, numbered 11-32 following the ten sephiroth. Each path carries a Hebrew letter and a tarot trump, which is what makes the Tree the hub of the whole correspondence system.",
+  "source": "gd",
+  "layout": {
+    "sephira.kether":    [50, 12],
+    "sephira.chokmah":   [86, 36],
+    "sephira.binah":     [14, 36],
+    "sephira.daath":     [50, 53],
+    "sephira.chesed":    [86, 74],
+    "sephira.geburah":   [14, 74],
+    "sephira.tiphareth": [50, 96],
+    "sephira.netzach":   [86, 122],
+    "sephira.hod":       [14, 122],
+    "sephira.yesod":     [50, 146],
+    "sephira.malkuth":   [50, 176]
+  },
+  "paths": [
+    {"n": 11, "letter": "letter.aleph",  "tarot": "tarot.0",  "from": "sephira.kether",    "to": "sephira.chokmah"},
+    {"n": 12, "letter": "letter.beth",   "tarot": "tarot.1",  "from": "sephira.kether",    "to": "sephira.binah"},
+    {"n": 13, "letter": "letter.gimel",  "tarot": "tarot.2",  "from": "sephira.kether",    "to": "sephira.tiphareth"},
+    {"n": 14, "letter": "letter.daleth", "tarot": "tarot.3",  "from": "sephira.chokmah",   "to": "sephira.binah"},
+    {"n": 15, "letter": "letter.heh",    "tarot": "tarot.4",  "from": "sephira.chokmah",   "to": "sephira.tiphareth"},
+    {"n": 16, "letter": "letter.vav",    "tarot": "tarot.5",  "from": "sephira.chokmah",   "to": "sephira.chesed"},
+    {"n": 17, "letter": "letter.zayin",  "tarot": "tarot.6",  "from": "sephira.binah",     "to": "sephira.tiphareth"},
+    {"n": 18, "letter": "letter.cheth",  "tarot": "tarot.7",  "from": "sephira.binah",     "to": "sephira.geburah"},
+    {"n": 19, "letter": "letter.teth",   "tarot": "tarot.8",  "from": "sephira.chesed",    "to": "sephira.geburah"},
+    {"n": 20, "letter": "letter.yod",    "tarot": "tarot.9",  "from": "sephira.chesed",    "to": "sephira.tiphareth"},
+    {"n": 21, "letter": "letter.kaph",   "tarot": "tarot.10", "from": "sephira.chesed",    "to": "sephira.netzach"},
+    {"n": 22, "letter": "letter.lamed",  "tarot": "tarot.11", "from": "sephira.geburah",   "to": "sephira.tiphareth"},
+    {"n": 23, "letter": "letter.mem",    "tarot": "tarot.12", "from": "sephira.geburah",   "to": "sephira.hod"},
+    {"n": 24, "letter": "letter.nun",    "tarot": "tarot.13", "from": "sephira.tiphareth", "to": "sephira.netzach"},
+    {"n": 25, "letter": "letter.samekh", "tarot": "tarot.14", "from": "sephira.tiphareth", "to": "sephira.yesod"},
+    {"n": 26, "letter": "letter.ayin",   "tarot": "tarot.15", "from": "sephira.tiphareth", "to": "sephira.hod"},
+    {"n": 27, "letter": "letter.peh",    "tarot": "tarot.16", "from": "sephira.netzach",   "to": "sephira.hod"},
+    {"n": 28, "letter": "letter.tzaddi", "tarot": "tarot.17", "from": "sephira.netzach",   "to": "sephira.yesod"},
+    {"n": 29, "letter": "letter.qoph",   "tarot": "tarot.18", "from": "sephira.netzach",   "to": "sephira.malkuth"},
+    {"n": 30, "letter": "letter.resh",   "tarot": "tarot.19", "from": "sephira.hod",       "to": "sephira.yesod"},
+    {"n": 31, "letter": "letter.shin",   "tarot": "tarot.20", "from": "sephira.hod",       "to": "sephira.malkuth"},
+    {"n": 32, "letter": "letter.tav",    "tarot": "tarot.21", "from": "sephira.yesod",     "to": "sephira.malkuth"}
+  ]
+}

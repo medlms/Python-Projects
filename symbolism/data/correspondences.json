@@ -1,182 +1,1127 @@
 [
   {
-    "source": "agrippa", "relation": "rules",
+    "source": "agrippa",
+    "relation": "rules",
     "note": "The seven planets and their metals - the oldest and most stable table in the Western tradition.",
     "links": {
-      "planet.sun": ["metal.gold"], "planet.moon": ["metal.silver"],
-      "planet.mercury": ["metal.quicksilver"], "planet.venus": ["metal.copper"],
-      "planet.mars": ["metal.iron"], "planet.jupiter": ["metal.tin"],
-      "planet.saturn": ["metal.lead"]
+      "planet.sun": [
+        "metal.gold"
+      ],
+      "planet.moon": [
+        "metal.silver"
+      ],
+      "planet.mercury": [
+        "metal.quicksilver"
+      ],
+      "planet.venus": [
+        "metal.copper"
+      ],
+      "planet.mars": [
+        "metal.iron"
+      ],
+      "planet.jupiter": [
+        "metal.tin"
+      ],
+      "planet.saturn": [
+        "metal.lead"
+      ]
     }
   },
   {
-    "source": "agrippa", "relation": "rules",
+    "source": "agrippa",
+    "relation": "rules",
     "note": "The planetary week, still visible in the Romance languages.",
     "links": {
-      "planet.sun": ["day.sunday"], "planet.moon": ["day.monday"],
-      "planet.mars": ["day.tuesday"], "planet.mercury": ["day.wednesday"],
-      "planet.jupiter": ["day.thursday"], "planet.venus": ["day.friday"],
-      "planet.saturn": ["day.saturday"]
+      "planet.sun": [
+        "day.sunday"
+      ],
+      "planet.moon": [
+        "day.monday"
+      ],
+      "planet.mars": [
+        "day.tuesday"
+      ],
+      "planet.mercury": [
+        "day.wednesday"
+      ],
+      "planet.jupiter": [
+        "day.thursday"
+      ],
+      "planet.venus": [
+        "day.friday"
+      ],
+      "planet.saturn": [
+        "day.saturday"
+      ]
     }
   },
   {
-    "source": "ptolemy", "relation": "rules",
+    "source": "ptolemy",
+    "relation": "rules",
     "note": "Classical domicile rulerships. Each planet but the lights takes two signs.",
     "links": {
-      "planet.sun": ["sign.leo"], "planet.moon": ["sign.cancer"],
-      "planet.mercury": ["sign.gemini", "sign.virgo"],
-      "planet.venus": ["sign.taurus", "sign.libra"],
-      "planet.mars": ["sign.aries", "sign.scorpio"],
-      "planet.jupiter": ["sign.sagittarius", "sign.pisces"],
-      "planet.saturn": ["sign.capricorn", "sign.aquarius"]
+      "planet.sun": [
+        "sign.leo"
+      ],
+      "planet.moon": [
+        "sign.cancer"
+      ],
+      "planet.mercury": [
+        "sign.gemini",
+        "sign.virgo"
+      ],
+      "planet.venus": [
+        "sign.taurus",
+        "sign.libra"
+      ],
+      "planet.mars": [
+        "sign.aries",
+        "sign.scorpio"
+      ],
+      "planet.jupiter": [
+        "sign.sagittarius",
+        "sign.pisces"
+      ],
+      "planet.saturn": [
+        "sign.capricorn",
+        "sign.aquarius"
+      ]
     }
   },
   {
-    "source": "modern-astrology", "relation": "rules",
+    "source": "modern-astrology",
+    "relation": "rules",
     "note": "Modern reassignments made after each discovery. They displace, rather than replace, the classical rulers above - which is why several signs now show two.",
     "links": {
-      "planet.uranus": ["sign.aquarius"], "planet.neptune": ["sign.pisces"],
-      "planet.pluto": ["sign.scorpio"]
+      "planet.uranus": [
+        "sign.aquarius"
+      ],
+      "planet.neptune": [
+        "sign.pisces"
+      ],
+      "planet.pluto": [
+        "sign.scorpio"
+      ]
     }
   },
   {
-    "source": "ptolemy", "relation": "corresponds",
+    "source": "ptolemy",
+    "relation": "corresponds",
     "note": "The four triplicities.",
     "links": {
-      "element.fire": ["sign.aries", "sign.leo", "sign.sagittarius"],
-      "element.earth": ["sign.taurus", "sign.virgo", "sign.capricorn"],
-      "element.air": ["sign.gemini", "sign.libra", "sign.aquarius"],
-      "element.water": ["sign.cancer", "sign.scorpio", "sign.pisces"]
+      "element.fire": [
+        "sign.aries",
+        "sign.leo",
+        "sign.sagittarius"
+      ],
+      "element.earth": [
+        "sign.taurus",
+        "sign.virgo",
+        "sign.capricorn"
+      ],
+      "element.air": [
+        "sign.gemini",
+        "sign.libra",
+        "sign.aquarius"
+      ],
+      "element.water": [
+        "sign.cancer",
+        "sign.scorpio",
+        "sign.pisces"
+      ]
     }
   },
   {
-    "source": "gd", "relation": "corresponds",
+    "source": "gd",
+    "relation": "corresponds",
     "note": "Elemental quarters as used in the lesser banishing ritual. A northern-hemisphere scheme.",
     "links": {
-      "element.air": ["direction.east"], "element.fire": ["direction.south"],
-      "element.water": ["direction.west"], "element.earth": ["direction.north"]
+      "element.air": [
+        "direction.east"
+      ],
+      "element.fire": [
+        "direction.south"
+      ],
+      "element.water": [
+        "direction.west"
+      ],
+      "element.earth": [
+        "direction.north"
+      ]
     }
   },
   {
-    "source": "gd", "relation": "corresponds",
+    "source": "gd",
+    "relation": "corresponds",
     "note": "The planetary spheres of the sephiroth.",
     "links": {
-      "sephira.binah": ["planet.saturn"], "sephira.chesed": ["planet.jupiter"],
-      "sephira.geburah": ["planet.mars"], "sephira.tiphareth": ["planet.sun"],
-      "sephira.netzach": ["planet.venus"], "sephira.hod": ["planet.mercury"],
-      "sephira.yesod": ["planet.moon"],
-      "sephira.malkuth": ["element.earth", "element.air", "element.fire", "element.water"]
+      "sephira.binah": [
+        "planet.saturn"
+      ],
+      "sephira.chesed": [
+        "planet.jupiter"
+      ],
+      "sephira.geburah": [
+        "planet.mars"
+      ],
+      "sephira.tiphareth": [
+        "planet.sun"
+      ],
+      "sephira.netzach": [
+        "planet.venus"
+      ],
+      "sephira.hod": [
+        "planet.mercury"
+      ],
+      "sephira.yesod": [
+        "planet.moon"
+      ],
+      "sephira.malkuth": [
+        "element.earth",
+        "element.air",
+        "element.fire",
+        "element.water"
+      ]
     }
   },
   {
-    "source": "sepher-yetzirah", "relation": "corresponds",
+    "source": "sepher-yetzirah",
+    "relation": "corresponds",
     "note": "The three mother letters. On these all recensions agree.",
     "links": {
-      "letter.aleph": ["element.air"], "letter.mem": ["element.water"],
-      "letter.shin": ["element.fire"]
+      "letter.aleph": [
+        "element.air"
+      ],
+      "letter.mem": [
+        "element.water"
+      ],
+      "letter.shin": [
+        "element.fire"
+      ]
     }
   },
   {
-    "source": "sepher-yetzirah", "relation": "corresponds",
+    "source": "sepher-yetzirah",
+    "relation": "corresponds",
     "note": "The twelve simple letters and the signs, in the order of the Hebrew alphabet.",
     "links": {
-      "letter.heh": ["sign.aries"], "letter.vav": ["sign.taurus"],
-      "letter.zayin": ["sign.gemini"], "letter.cheth": ["sign.cancer"],
-      "letter.teth": ["sign.leo"], "letter.yod": ["sign.virgo"],
-      "letter.lamed": ["sign.libra"], "letter.nun": ["sign.scorpio"],
-      "letter.samekh": ["sign.sagittarius"], "letter.ayin": ["sign.capricorn"],
-      "letter.tzaddi": ["sign.aquarius"], "letter.qoph": ["sign.pisces"]
+      "letter.heh": [
+        "sign.aries"
+      ],
+      "letter.vav": [
+        "sign.taurus"
+      ],
+      "letter.zayin": [
+        "sign.gemini"
+      ],
+      "letter.cheth": [
+        "sign.cancer"
+      ],
+      "letter.teth": [
+        "sign.leo"
+      ],
+      "letter.yod": [
+        "sign.virgo"
+      ],
+      "letter.lamed": [
+        "sign.libra"
+      ],
+      "letter.nun": [
+        "sign.scorpio"
+      ],
+      "letter.samekh": [
+        "sign.sagittarius"
+      ],
+      "letter.ayin": [
+        "sign.capricorn"
+      ],
+      "letter.tzaddi": [
+        "sign.aquarius"
+      ],
+      "letter.qoph": [
+        "sign.pisces"
+      ]
     }
   },
   {
-    "source": "gd", "relation": "corresponds",
+    "source": "gd",
+    "relation": "corresponds",
     "note": "The seven double letters and the planets, in the Golden Dawn's order. Compare the Gra recension below - they do not agree, and every tarot attribution downstream depends on which you take.",
     "links": {
-      "letter.beth": ["planet.mercury"], "letter.gimel": ["planet.moon"],
-      "letter.daleth": ["planet.venus"], "letter.kaph": ["planet.jupiter"],
-      "letter.peh": ["planet.mars"], "letter.resh": ["planet.sun"],
-      "letter.tav": ["planet.saturn"]
+      "letter.beth": [
+        "planet.mercury"
+      ],
+      "letter.gimel": [
+        "planet.moon"
+      ],
+      "letter.daleth": [
+        "planet.venus"
+      ],
+      "letter.kaph": [
+        "planet.jupiter"
+      ],
+      "letter.peh": [
+        "planet.mars"
+      ],
+      "letter.resh": [
+        "planet.sun"
+      ],
+      "letter.tav": [
+        "planet.saturn"
+      ]
     }
   },
   {
-    "source": "sepher-yetzirah", "relation": "corresponds",
+    "source": "sepher-yetzirah",
+    "relation": "corresponds",
     "note": "The same seven doubles in the Gra recension, which runs the planets in Chaldean order from Saturn. Directly contradicts the Golden Dawn table.",
     "links": {
-      "letter.beth": ["planet.saturn"], "letter.gimel": ["planet.jupiter"],
-      "letter.daleth": ["planet.mars"], "letter.kaph": ["planet.sun"],
-      "letter.peh": ["planet.venus"], "letter.resh": ["planet.mercury"],
-      "letter.tav": ["planet.moon"]
+      "letter.beth": [
+        "planet.saturn"
+      ],
+      "letter.gimel": [
+        "planet.jupiter"
+      ],
+      "letter.daleth": [
+        "planet.mars"
+      ],
+      "letter.kaph": [
+        "planet.sun"
+      ],
+      "letter.peh": [
+        "planet.venus"
+      ],
+      "letter.resh": [
+        "planet.mercury"
+      ],
+      "letter.tav": [
+        "planet.moon"
+      ]
     }
   },
   {
-    "source": "777", "relation": "corresponds",
+    "source": "777",
+    "relation": "corresponds",
     "note": "Planetary colours, Queen scale.",
     "links": {
-      "planet.saturn": ["colour.black"], "planet.jupiter": ["colour.blue"],
-      "planet.mars": ["colour.red"], "planet.sun": ["colour.yellow"],
-      "planet.venus": ["colour.green"], "planet.moon": ["colour.white"],
-      "planet.mercury": ["colour.purple"]
+      "planet.saturn": [
+        "colour.black"
+      ],
+      "planet.jupiter": [
+        "colour.blue"
+      ],
+      "planet.mars": [
+        "colour.red"
+      ],
+      "planet.sun": [
+        "colour.yellow"
+      ],
+      "planet.venus": [
+        "colour.green"
+      ],
+      "planet.moon": [
+        "colour.white"
+      ],
+      "planet.mercury": [
+        "colour.purple"
+      ]
     }
   },
   {
-    "source": "folk", "relation": "corresponds",
+    "source": "folk",
+    "relation": "corresponds",
     "note": "Colours of the alchemical stages, taken from the stage names themselves.",
     "links": {
-      "alchemy.nigredo": ["colour.black", "planet.saturn", "metal.lead"],
-      "alchemy.albedo": ["colour.white", "planet.moon", "metal.silver"],
-      "alchemy.citrinitas": ["colour.yellow"],
-      "alchemy.rubedo": ["colour.red", "planet.sun", "metal.gold"]
+      "alchemy.nigredo": [
+        "colour.black",
+        "planet.saturn",
+        "metal.lead"
+      ],
+      "alchemy.albedo": [
+        "colour.white",
+        "planet.moon",
+        "metal.silver"
+      ],
+      "alchemy.citrinitas": [
+        "colour.yellow"
+      ],
+      "alchemy.rubedo": [
+        "colour.red",
+        "planet.sun",
+        "metal.gold"
+      ]
     }
   },
   {
-    "source": "paracelsus", "relation": "corresponds",
+    "source": "paracelsus",
+    "relation": "corresponds",
     "note": "The tria prima and their elemental character.",
     "links": {
-      "alchemy.salt": ["element.earth"], "alchemy.sulphur": ["element.fire"],
-      "alchemy.mercury-principle": ["element.air", "planet.mercury"]
+      "alchemy.salt": [
+        "element.earth"
+      ],
+      "alchemy.sulphur": [
+        "element.fire"
+      ],
+      "alchemy.mercury-principle": [
+        "element.air",
+        "planet.mercury"
+      ]
     }
   },
   {
-    "source": "culpeper", "relation": "rules",
+    "source": "culpeper",
+    "relation": "rules",
     "note": "Planetary rulerships of plants, from the Complete Herbal.",
     "links": {
-      "planet.sun": ["herb.st-johns-wort", "herb.chamomile"],
-      "planet.mercury": ["herb.lavender", "herb.fennel"],
-      "planet.venus": ["herb.rose-herb", "herb.yarrow", "herb.vervain", "herb.mugwort"],
-      "planet.mars": ["herb.nettle", "herb.wormwood", "herb.basil"],
-      "planet.jupiter": ["herb.sage"],
-      "planet.saturn": ["herb.comfrey", "herb.henbane"]
+      "planet.sun": [
+        "herb.st-johns-wort",
+        "herb.chamomile"
+      ],
+      "planet.mercury": [
+        "herb.lavender",
+        "herb.fennel"
+      ],
+      "planet.venus": [
+        "herb.rose-herb",
+        "herb.yarrow",
+        "herb.vervain",
+        "herb.mugwort"
+      ],
+      "planet.mars": [
+        "herb.nettle",
+        "herb.wormwood",
+        "herb.basil"
+      ],
+      "planet.jupiter": [
+        "herb.sage"
+      ],
+      "planet.saturn": [
+        "herb.comfrey",
+        "herb.henbane"
+      ]
     }
   },
   {
-    "source": "folk", "relation": "corresponds",
+    "source": "folk",
+    "relation": "corresponds",
     "note": "Readings widely current but without a single traceable origin. Treat as contemporary usage, not as inherited doctrine.",
     "links": {
-      "symbol.serpent": ["planet.mercury", "letter.teth", "alchemy.ouroboros", "element.earth"],
-      "symbol.rose": ["planet.venus", "colour.red", "herb.rose-herb"],
-      "symbol.raven": ["planet.saturn", "colour.black"],
-      "symbol.wolf": ["planet.mars"],
-      "symbol.owl": ["planet.saturn", "sign.capricorn"],
-      "symbol.mirror": ["planet.moon", "metal.silver", "element.water"],
-      "symbol.moon-image": ["planet.moon", "metal.silver", "sephira.yesod"],
-      "symbol.blood": ["planet.mars", "colour.red", "metal.iron"],
-      "symbol.mountain": ["element.earth", "planet.saturn"],
-      "symbol.well": ["element.water", "planet.moon"],
-      "symbol.tree": ["sephira.malkuth", "element.earth"],
-      "symbol.egg": ["element.spirit"],
-      "symbol.spiral": ["planet.moon"],
-      "symbol.salt-folk": ["alchemy.salt", "element.earth"],
-      "symbol.crossroads": ["symbol.threshold", "planet.mercury"],
-      "symbol.key": ["planet.mercury", "symbol.threshold"],
-      "symbol.thread": ["planet.saturn", "sign.virgo"],
-      "symbol.bee": ["planet.venus", "colour.yellow"],
-      "symbol.eye": ["planet.sun"],
-      "symbol.ladder": ["symbol.tree", "sephira.malkuth"],
-      "symbol.pentagram": ["element.spirit", "element.fire", "element.water", "element.air", "element.earth"],
-      "symbol.hexagram-figure": ["element.fire", "element.water"],
-      "symbol.labyrinth": ["symbol.spiral", "symbol.threshold"],
-      "symbol.veil": ["sephira.daath"],
-      "symbol.moth": ["planet.moon", "element.fire"]
+      "symbol.serpent": [
+        "planet.mercury",
+        "letter.teth",
+        "alchemy.ouroboros",
+        "element.earth"
+      ],
+      "symbol.rose": [
+        "planet.venus",
+        "colour.red",
+        "herb.rose-herb"
+      ],
+      "symbol.raven": [
+        "planet.saturn",
+        "colour.black"
+      ],
+      "symbol.wolf": [
+        "planet.mars"
+      ],
+      "symbol.owl": [
+        "planet.saturn",
+        "sign.capricorn"
+      ],
+      "symbol.mirror": [
+        "planet.moon",
+        "metal.silver",
+        "element.water"
+      ],
+      "symbol.moon-image": [
+        "planet.moon",
+        "metal.silver",
+        "sephira.yesod"
+      ],
+      "symbol.blood": [
+        "planet.mars",
+        "colour.red",
+        "metal.iron"
+      ],
+      "symbol.mountain": [
+        "element.earth",
+        "planet.saturn"
+      ],
+      "symbol.well": [
+        "element.water",
+        "planet.moon"
+      ],
+      "symbol.tree": [
+        "sephira.malkuth",
+        "element.earth"
+      ],
+      "symbol.egg": [
+        "element.spirit"
+      ],
+      "symbol.spiral": [
+        "planet.moon"
+      ],
+      "symbol.salt-folk": [
+        "alchemy.salt",
+        "element.earth"
+      ],
+      "symbol.crossroads": [
+        "symbol.threshold",
+        "planet.mercury"
+      ],
+      "symbol.key": [
+        "planet.mercury",
+        "symbol.threshold"
+      ],
+      "symbol.thread": [
+        "planet.saturn",
+        "sign.virgo"
+      ],
+      "symbol.bee": [
+        "planet.venus",
+        "colour.yellow"
+      ],
+      "symbol.eye": [
+        "planet.sun"
+      ],
+      "symbol.ladder": [
+        "symbol.tree",
+        "sephira.malkuth"
+      ],
+      "symbol.pentagram": [
+        "element.spirit",
+        "element.fire",
+        "element.water",
+        "element.air",
+        "element.earth"
+      ],
+      "symbol.hexagram-figure": [
+        "element.fire",
+        "element.water"
+      ],
+      "symbol.labyrinth": [
+        "symbol.spiral",
+        "symbol.threshold"
+      ],
+      "symbol.veil": [
+        "sephira.daath"
+      ],
+      "symbol.moth": [
+        "planet.moon",
+        "element.fire"
+      ]
+    }
+  },
+  {
+    "source": "gd",
+    "relation": "attributed",
+    "note": "Golden Dawn attributions of the tarot: trumps to the Hebrew letters and their signs, minors to the thirty-six decans.",
+    "links": {
+      "tarot.0": [
+        "letter.aleph",
+        "element.air"
+      ],
+      "tarot.1": [
+        "letter.beth",
+        "planet.mercury"
+      ],
+      "tarot.2": [
+        "letter.gimel",
+        "planet.moon"
+      ],
+      "tarot.3": [
+        "letter.daleth",
+        "planet.venus"
+      ],
+      "tarot.4": [
+        "letter.heh",
+        "sign.aries"
+      ],
+      "tarot.5": [
+        "letter.vav",
+        "sign.taurus"
+      ],
+      "tarot.6": [
+        "letter.zayin",
+        "sign.gemini"
+      ],
+      "tarot.7": [
+        "letter.cheth",
+        "sign.cancer"
+      ],
+      "tarot.8": [
+        "letter.teth",
+        "sign.leo"
+      ],
+      "tarot.9": [
+        "letter.yod",
+        "sign.virgo"
+      ],
+      "tarot.10": [
+        "letter.kaph",
+        "planet.jupiter"
+      ],
+      "tarot.11": [
+        "letter.lamed",
+        "sign.libra"
+      ],
+      "tarot.12": [
+        "letter.mem",
+        "element.water"
+      ],
+      "tarot.13": [
+        "letter.nun",
+        "sign.scorpio"
+      ],
+      "tarot.14": [
+        "letter.samekh",
+        "sign.sagittarius"
+      ],
+      "tarot.15": [
+        "letter.ayin",
+        "sign.capricorn"
+      ],
+      "tarot.16": [
+        "letter.peh",
+        "planet.mars"
+      ],
+      "tarot.17": [
+        "letter.tzaddi",
+        "sign.aquarius"
+      ],
+      "tarot.18": [
+        "letter.qoph",
+        "sign.pisces"
+      ],
+      "tarot.19": [
+        "letter.resh",
+        "planet.sun"
+      ],
+      "tarot.20": [
+        "letter.shin",
+        "element.fire"
+      ],
+      "tarot.21": [
+        "letter.tav",
+        "planet.saturn"
+      ],
+      "tarot.wands.1": [
+        "element.fire"
+      ],
+      "tarot.wands.2": [
+        "element.fire",
+        "planet.mars",
+        "sign.aries"
+      ],
+      "tarot.wands.3": [
+        "element.fire",
+        "planet.sun",
+        "sign.aries"
+      ],
+      "tarot.wands.4": [
+        "element.fire",
+        "planet.venus",
+        "sign.aries"
+      ],
+      "tarot.wands.5": [
+        "element.fire",
+        "planet.saturn",
+        "sign.leo"
+      ],
+      "tarot.wands.6": [
+        "element.fire",
+        "planet.jupiter",
+        "sign.leo"
+      ],
+      "tarot.wands.7": [
+        "element.fire",
+        "planet.mars",
+        "sign.leo"
+      ],
+      "tarot.wands.8": [
+        "element.fire",
+        "planet.mercury",
+        "sign.sagittarius"
+      ],
+      "tarot.wands.9": [
+        "element.fire",
+        "planet.moon",
+        "sign.sagittarius"
+      ],
+      "tarot.wands.10": [
+        "element.fire",
+        "planet.saturn",
+        "sign.sagittarius"
+      ],
+      "tarot.wands.page": [
+        "element.fire",
+        "element.earth"
+      ],
+      "tarot.wands.knight": [
+        "element.fire",
+        "element.fire"
+      ],
+      "tarot.wands.queen": [
+        "element.fire",
+        "element.water"
+      ],
+      "tarot.wands.king": [
+        "element.fire",
+        "element.air"
+      ],
+      "tarot.cups.1": [
+        "element.water"
+      ],
+      "tarot.cups.2": [
+        "element.water",
+        "planet.venus",
+        "sign.cancer"
+      ],
+      "tarot.cups.3": [
+        "element.water",
+        "planet.mercury",
+        "sign.cancer"
+      ],
+      "tarot.cups.4": [
+        "element.water",
+        "planet.moon",
+        "sign.cancer"
+      ],
+      "tarot.cups.5": [
+        "element.water",
+        "planet.mars",
+        "sign.scorpio"
+      ],
+      "tarot.cups.6": [
+        "element.water",
+        "planet.sun",
+        "sign.scorpio"
+      ],
+      "tarot.cups.7": [
+        "element.water",
+        "planet.venus",
+        "sign.scorpio"
+      ],
+      "tarot.cups.8": [
+        "element.water",
+        "planet.saturn",
+        "sign.pisces"
+      ],
+      "tarot.cups.9": [
+        "element.water",
+        "planet.jupiter",
+        "sign.pisces"
+      ],
+      "tarot.cups.10": [
+        "element.water",
+        "planet.mars",
+        "sign.pisces"
+      ],
+      "tarot.cups.page": [
+        "element.water",
+        "element.earth"
+      ],
+      "tarot.cups.knight": [
+        "element.water",
+        "element.fire"
+      ],
+      "tarot.cups.queen": [
+        "element.water",
+        "element.water"
+      ],
+      "tarot.cups.king": [
+        "element.water",
+        "element.air"
+      ],
+      "tarot.swords.1": [
+        "element.air"
+      ],
+      "tarot.swords.2": [
+        "element.air",
+        "planet.moon",
+        "sign.libra"
+      ],
+      "tarot.swords.3": [
+        "element.air",
+        "planet.saturn",
+        "sign.libra"
+      ],
+      "tarot.swords.4": [
+        "element.air",
+        "planet.jupiter",
+        "sign.libra"
+      ],
+      "tarot.swords.5": [
+        "element.air",
+        "planet.venus",
+        "sign.aquarius"
+      ],
+      "tarot.swords.6": [
+        "element.air",
+        "planet.mercury",
+        "sign.aquarius"
+      ],
+      "tarot.swords.7": [
+        "element.air",
+        "planet.moon",
+        "sign.aquarius"
+      ],
+      "tarot.swords.8": [
+        "element.air",
+        "planet.jupiter",
+        "sign.gemini"
+      ],
+      "tarot.swords.9": [
+        "element.air",
+        "planet.mars",
+        "sign.gemini"
+      ],
+      "tarot.swords.10": [
+        "element.air",
+        "planet.sun",
+        "sign.gemini"
+      ],
+      "tarot.swords.page": [
+        "element.air",
+        "element.earth"
+      ],
+      "tarot.swords.knight": [
+        "element.air",
+        "element.fire"
+      ],
+      "tarot.swords.queen": [
+        "element.air",
+        "element.water"
+      ],
+      "tarot.swords.king": [
+        "element.air",
+        "element.air"
+      ],
+      "tarot.pentacles.1": [
+        "element.earth"
+      ],
+      "tarot.pentacles.2": [
+        "element.earth",
+        "planet.jupiter",
+        "sign.capricorn"
+      ],
+      "tarot.pentacles.3": [
+        "element.earth",
+        "planet.mars",
+        "sign.capricorn"
+      ],
+      "tarot.pentacles.4": [
+        "element.earth",
+        "planet.sun",
+        "sign.capricorn"
+      ],
+      "tarot.pentacles.5": [
+        "element.earth",
+        "planet.mercury",
+        "sign.taurus"
+      ],
+      "tarot.pentacles.6": [
+        "element.earth",
+        "planet.moon",
+        "sign.taurus"
+      ],
+      "tarot.pentacles.7": [
+        "element.earth",
+        "planet.saturn",
+        "sign.taurus"
+      ],
+      "tarot.pentacles.8": [
+        "element.earth",
+        "planet.sun",
+        "sign.virgo"
+      ],
+      "tarot.pentacles.9": [
+        "element.earth",
+        "planet.venus",
+        "sign.virgo"
+      ],
+      "tarot.pentacles.10": [
+        "element.earth",
+        "planet.mercury",
+        "sign.virgo"
+      ],
+      "tarot.pentacles.page": [
+        "element.earth",
+        "element.earth"
+      ],
+      "tarot.pentacles.knight": [
+        "element.earth",
+        "element.fire"
+      ],
+      "tarot.pentacles.queen": [
+        "element.earth",
+        "element.water"
+      ],
+      "tarot.pentacles.king": [
+        "element.earth",
+        "element.air"
+      ]
+    }
+  },
+  {
+    "source": "777",
+    "relation": "attributed",
+    "note": "Crowley's revision: 'Tzaddi is not the Star'. He swapped the Emperor and the Star between Heh and Tzaddi. Recorded alongside the Golden Dawn attribution, not in place of it.",
+    "links": {
+      "tarot.17": [
+        "letter.heh"
+      ],
+      "tarot.4": [
+        "letter.tzaddi"
+      ]
+    }
+  },
+  {
+    "source": "folk",
+    "relation": "corresponds",
+    "note": "Trigram images mapped onto the four Western elements. A convenience for cross-reference only - the I Ching's own system is the five phases, which does not map cleanly onto four elements.",
+    "links": {
+      "hexagram.1": [
+        "element.air"
+      ],
+      "hexagram.2": [
+        "element.earth"
+      ],
+      "hexagram.3": [
+        "element.fire",
+        "element.water"
+      ],
+      "hexagram.4": [
+        "element.earth",
+        "element.water"
+      ],
+      "hexagram.5": [
+        "element.air",
+        "element.water"
+      ],
+      "hexagram.6": [
+        "element.air",
+        "element.water"
+      ],
+      "hexagram.7": [
+        "element.earth",
+        "element.water"
+      ],
+      "hexagram.8": [
+        "element.earth",
+        "element.water"
+      ],
+      "hexagram.9": [
+        "element.air"
+      ],
+      "hexagram.10": [
+        "element.air",
+        "element.water"
+      ],
+      "hexagram.11": [
+        "element.air",
+        "element.earth"
+      ],
+      "hexagram.12": [
+        "element.air",
+        "element.earth"
+      ],
+      "hexagram.13": [
+        "element.air",
+        "element.fire"
+      ],
+      "hexagram.14": [
+        "element.air",
+        "element.fire"
+      ],
+      "hexagram.15": [
+        "element.earth"
+      ],
+      "hexagram.16": [
+        "element.earth",
+        "element.fire"
+      ],
+      "hexagram.17": [
+        "element.fire",
+        "element.water"
+      ],
+      "hexagram.18": [
+        "element.air",
+        "element.earth"
+      ],
+      "hexagram.19": [
+        "element.earth",
+        "element.water"
+      ],
+      "hexagram.20": [
+        "element.air",
+        "element.earth"
+      ],
+      "hexagram.21": [
+        "element.fire"
+      ],
+      "hexagram.22": [
+        "element.earth",
+        "element.fire"
+      ],
+      "hexagram.23": [
+        "element.earth"
+      ],
+      "hexagram.24": [
+        "element.earth",
+        "element.fire"
+      ],
+      "hexagram.25": [
+        "element.air",
+        "element.fire"
+      ],
+      "hexagram.26": [
+        "element.air",
+        "element.earth"
+      ],
+      "hexagram.27": [
+        "element.earth",
+        "element.fire"
+      ],
+      "hexagram.28": [
+        "element.air",
+        "element.water"
+      ],
+      "hexagram.29": [
+        "element.water"
+      ],
+      "hexagram.30": [
+        "element.fire"
+      ],
+      "hexagram.31": [
+        "element.earth",
+        "element.water"
+      ],
+      "hexagram.32": [
+        "element.air",
+        "element.fire"
+      ],
+      "hexagram.33": [
+        "element.air",
+        "element.earth"
+      ],
+      "hexagram.34": [
+        "element.air",
+        "element.fire"
+      ],
+      "hexagram.35": [
+        "element.earth",
+        "element.fire"
+      ],
+      "hexagram.36": [
+        "element.earth",
+        "element.fire"
+      ],
+      "hexagram.37": [
+        "element.air",
+        "element.fire"
+      ],
+      "hexagram.38": [
+        "element.fire",
+        "element.water"
+      ],
+      "hexagram.39": [
+        "element.earth",
+        "element.water"
+      ],
+      "hexagram.40": [
+        "element.fire",
+        "element.water"
+      ],
+      "hexagram.41": [
+        "element.earth",
+        "element.water"
+      ],
+      "hexagram.42": [
+        "element.air",
+        "element.fire"
+      ],
+      "hexagram.43": [
+        "element.air",
+        "element.water"
+      ],
+      "hexagram.44": [
+        "element.air"
+      ],
+      "hexagram.45": [
+        "element.earth",
+        "element.water"
+      ],
+      "hexagram.46": [
+        "element.air",
+        "element.earth"
+      ],
+      "hexagram.47": [
+        "element.water"
+      ],
+      "hexagram.48": [
+        "element.air",
+        "element.water"
+      ],
+      "hexagram.49": [
+        "element.fire",
+        "element.water"
+      ],
+      "hexagram.50": [
+        "element.air",
+        "element.fire"
+      ],
+      "hexagram.51": [
+        "element.fire"
+      ],
+      "hexagram.52": [
+        "element.earth"
+      ],
+      "hexagram.53": [
+        "element.air",
+        "element.earth"
+      ],
+      "hexagram.54": [
+        "element.fire",
+        "element.water"
+      ],
+      "hexagram.55": [
+        "element.fire"
+      ],
+      "hexagram.56": [
+        "element.earth",
+        "element.fire"
+      ],
+      "hexagram.57": [
+        "element.air"
+      ],
+      "hexagram.58": [
+        "element.water"
+      ],
+      "hexagram.59": [
+        "element.air",
+        "element.water"
+      ],
+      "hexagram.60": [
+        "element.water"
+      ],
+      "hexagram.61": [
+        "element.air",
+        "element.water"
+      ],
+      "hexagram.62": [
+        "element.earth",
+        "element.fire"
+      ],
+      "hexagram.63": [
+        "element.fire",
+        "element.water"
+      ],
+      "hexagram.64": [
+        "element.fire",
+        "element.water"
+      ]
     }
   }
 ]

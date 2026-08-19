@@ -42,6 +42,7 @@ def seed(conn, verbose=True):
             node_count += 1
 
     edge_count = _seed_edges(conn)
+    edge_count += _seed_paths(conn)
     conn.commit()
 
     if verbose:
@@ -111,6 +112,26 @@ def _seed_edges(conn):
             "correspondences point at %d node(s) that do not exist: %s"
             % (len(missing), ", ".join(sorted(missing)))
         )
+    return count
+
+
+def _seed_paths(conn):
+    """The Tree of Life paths are edges too: each joins two sephiroth and
+    carries a Hebrew letter and a tarot trump."""
+    spec = load_json(os.path.join(DATA, "paths.json"))
+    source = spec["source"]
+    known = {row[0] for row in conn.execute("SELECT id FROM nodes")}
+    count = 0
+    for path in spec["paths"]:
+        note = "Path %d of the Tree of Life." % path["n"]
+        pairs = [
+            (path["letter"], path["from"]), (path["letter"], path["to"]),
+            (path["tarot"], path["from"]), (path["tarot"], path["to"]),
+        ]
+        for src, dst in pairs:
+            if src in known and dst in known:
+                add_edge(conn, src, dst, "path", source, note)
+                count += 1
     return count
 
 

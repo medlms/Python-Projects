@@ -1,0 +1,1480 @@
+[
+ {
+  "id": "tarot.0",
+  "kind": "tarot",
+  "name": "The Fool",
+  "glyph": "🃏",
+  "sort": 0,
+  "tradition": "Tarot (major arcana)",
+  "summary": "Beginning without a plan, and the freedom of having nothing to lose.",
+  "body": "The figure steps off a cliff with a dog at his heel and his eyes on the sky. Zero is not a number in the sequence; it is the state before the sequence starts, which is why it is the only trump that can be placed anywhere in the deck.\n\nRead as innocence, risk and originating impulse. Reversed, recklessness, or a refusal to grow up.",
+  "data": {
+   "arcana": "major",
+   "number": 0,
+   "upright": "innocence, leap, potential",
+   "reversed": "recklessness, naivety, refusal to commit",
+   "keywords": "trump major arcana the fool"
+  }
+ },
+ {
+  "id": "tarot.1",
+  "kind": "tarot",
+  "name": "The Magician",
+  "glyph": "☿",
+  "sort": 1,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The tools laid out, and the will to use them.",
+  "body": "All four suit emblems are on his table: he has everything he needs and the question is only what he intends. One hand up, one down - 'as above, so below' made into a posture.\n\nRead as skill, concentration and manifestation. Reversed, manipulation, or power without a purpose.",
+  "data": {
+   "arcana": "major",
+   "number": 1,
+   "upright": "will, skill, manifestation",
+   "reversed": "manipulation, trickery, untapped talent",
+   "keywords": "trump major arcana the magician"
+  }
+ },
+ {
+  "id": "tarot.2",
+  "kind": "tarot",
+  "name": "The High Priestess",
+  "glyph": "☽",
+  "sort": 2,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The knowledge that is not spoken, between the two pillars.",
+  "body": "She sits between a black pillar and a white one with a veil behind her and a scroll half-hidden in her lap. On the Tree of Life her path crosses the Abyss itself.\n\nRead as intuition, secrets and the unconscious. Reversed, secrets kept too long, or intuition ignored.",
+  "data": {
+   "arcana": "major",
+   "number": 2,
+   "upright": "intuition, mystery, the unspoken",
+   "reversed": "secrets withheld, disconnection from instinct",
+   "keywords": "trump major arcana the high priestess"
+  }
+ },
+ {
+  "id": "tarot.3",
+  "kind": "tarot",
+  "name": "The Empress",
+  "glyph": "♀",
+  "sort": 3,
+  "tradition": "Tarot (major arcana)",
+  "summary": "Abundance that does not have to be worked for.",
+  "body": "Enthroned in a field of ripe wheat, crowned with stars. Where the High Priestess conceals, the Empress produces.\n\nRead as fertility, sensuality, nurture and creative plenty. Reversed, smothering, dependence, or creative block.",
+  "data": {
+   "arcana": "major",
+   "number": 3,
+   "upright": "abundance, fertility, nurture",
+   "reversed": "smothering, dependence, creative block",
+   "keywords": "trump major arcana the empress"
+  }
+ },
+ {
+  "id": "tarot.4",
+  "kind": "tarot",
+  "name": "The Emperor",
+  "glyph": "♈",
+  "sort": 4,
+  "tradition": "Tarot (major arcana)",
+  "summary": "Structure imposed, and defended.",
+  "body": "A stone throne with rams' heads, armour under the robe. He rules by rule - the principle that a thing lasts only if it has an order it can be held to.\n\nRead as authority, boundaries and stability. Reversed, rigidity, domination, or the collapse of authority.",
+  "data": {
+   "arcana": "major",
+   "number": 4,
+   "upright": "authority, structure, protection",
+   "reversed": "rigidity, domination, weak leadership",
+   "keywords": "trump major arcana the emperor"
+  }
+ },
+ {
+  "id": "tarot.5",
+  "kind": "tarot",
+  "name": "The Hierophant",
+  "glyph": "♉",
+  "sort": 5,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The tradition, and the price of admission to it.",
+  "body": "He blesses two kneeling figures with the crossed keys at his feet. The card of institutions, orthodoxy and transmitted knowledge - what you are taught rather than what you find.\n\nRead as teaching, convention and belonging. Reversed, dogma, or a necessary break with the institution.",
+  "data": {
+   "arcana": "major",
+   "number": 5,
+   "upright": "tradition, teaching, belonging",
+   "reversed": "dogma, rebellion, hollow ritual",
+   "keywords": "trump major arcana the hierophant"
+  }
+ },
+ {
+  "id": "tarot.6",
+  "kind": "tarot",
+  "name": "The Lovers",
+  "glyph": "♊",
+  "sort": 6,
+  "tradition": "Tarot (major arcana)",
+  "summary": "A choice between two things that cannot both be had.",
+  "body": "Older decks show a young man choosing between two women with a cupid overhead; the Waite version shows Eden before the fall. Either way the card is about a decision, not merely a romance - Zayin, the sword, cuts.\n\nRead as union, alignment of values, and the moment of choosing. Reversed, misalignment, avoidance of the choice.",
+  "data": {
+   "arcana": "major",
+   "number": 6,
+   "upright": "union, choice, alignment",
+   "reversed": "misalignment, avoidance, discord",
+   "keywords": "trump major arcana the lovers"
+  }
+ },
+ {
+  "id": "tarot.7",
+  "kind": "tarot",
+  "name": "The Chariot",
+  "glyph": "♋",
+  "sort": 7,
+  "tradition": "Tarot (major arcana)",
+  "summary": "Two forces pulling opposite ways, held to one road.",
+  "body": "The sphinxes drawing the chariot are black and white and face different directions; there are no reins. The driver's control is exerted by will alone, and only for as long as his attention holds.\n\nRead as victory through discipline, momentum, and travel. Reversed, loss of direction, or force applied where it does not belong.",
+  "data": {
+   "arcana": "major",
+   "number": 7,
+   "upright": "control, momentum, victory",
+   "reversed": "loss of direction, forced advance",
+   "keywords": "trump major arcana the chariot"
+  }
+ },
+ {
+  "id": "tarot.8",
+  "kind": "tarot",
+  "name": "Strength",
+  "glyph": "♌",
+  "sort": 8,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The lion is not defeated. It is quieted.",
+  "body": "A woman closes a lion's jaws with her hands, wearing the same lemniscate as the Magician. Nothing here is subdued by force, which is the whole argument of the card.\n\nRead as patience, courage and the mastery of appetite. Reversed, self-doubt, or force where patience was needed.",
+  "data": {
+   "arcana": "major",
+   "number": 8,
+   "upright": "patience, courage, gentle mastery",
+   "reversed": "self-doubt, raw force, appetite unchecked",
+   "keywords": "trump major arcana strength"
+  }
+ },
+ {
+  "id": "tarot.9",
+  "kind": "tarot",
+  "name": "The Hermit",
+  "glyph": "♍",
+  "sort": 9,
+  "tradition": "Tarot (major arcana)",
+  "summary": "Withdrawal, and a light carried for whoever follows.",
+  "body": "An old man on a peak with a lantern holding a single star. The withdrawal is deliberate and temporary; the lamp is raised, not hidden.\n\nRead as solitude, searching and hard-won guidance. Reversed, isolation, or advice refused.",
+  "data": {
+   "arcana": "major",
+   "number": 9,
+   "upright": "solitude, searching, guidance",
+   "reversed": "isolation, loneliness, advice refused",
+   "keywords": "trump major arcana the hermit"
+  }
+ },
+ {
+  "id": "tarot.10",
+  "kind": "tarot",
+  "name": "Wheel of Fortune",
+  "glyph": "♃",
+  "sort": 10,
+  "tradition": "Tarot (major arcana)",
+  "summary": "What rises will come round again.",
+  "body": "The medieval rota fortunae, with figures bound to a turning rim. The point is not that fortune is kind but that it does not stay - the top of the wheel is a position, not an achievement.\n\nRead as cycles, luck and turning points. Reversed, resistance to a turn that is happening anyway.",
+  "data": {
+   "arcana": "major",
+   "number": 10,
+   "upright": "cycles, turning point, fortune",
+   "reversed": "resistance, bad timing, a cycle repeating",
+   "keywords": "trump major arcana wheel of fortune"
+  }
+ },
+ {
+  "id": "tarot.11",
+  "kind": "tarot",
+  "name": "Justice",
+  "glyph": "♎",
+  "sort": 11,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The scales, and the sword that enforces them.",
+  "body": "Sword upright in one hand, scales level in the other, eyes uncovered. Not mercy - measurement, and then consequence.\n\nRead as fairness, accountability and cause following effect. Reversed, bias, evasion, or a reckoning deferred.",
+  "data": {
+   "arcana": "major",
+   "number": 11,
+   "upright": "fairness, accountability, consequence",
+   "reversed": "bias, evasion, unfairness",
+   "keywords": "trump major arcana justice"
+  }
+ },
+ {
+  "id": "tarot.12",
+  "kind": "tarot",
+  "name": "The Hanged Man",
+  "glyph": "🜄",
+  "sort": 12,
+  "tradition": "Tarot (major arcana)",
+  "summary": "Suspended by choice, seeing it the other way up.",
+  "body": "He hangs by one ankle from a living tree, hands behind his back, a halo round his head. The rope is not a punishment in most readings - it is a position taken on purpose, and the reward is the inversion.\n\nRead as pause, surrender, and reversal of perspective. Reversed, stalling, or a sacrifice made for nothing.",
+  "data": {
+   "arcana": "major",
+   "number": 12,
+   "upright": "pause, surrender, new perspective",
+   "reversed": "stalling, pointless sacrifice, stuck",
+   "keywords": "trump major arcana the hanged man"
+  }
+ },
+ {
+  "id": "tarot.13",
+  "kind": "tarot",
+  "name": "Death",
+  "glyph": "♏",
+  "sort": 13,
+  "tradition": "Tarot (major arcana)",
+  "summary": "An ending that is not negotiable.",
+  "body": "A skeleton rides past a king, a bishop and a child; the sun rises between two towers behind. The card is rarely read as literal death, but the tradition is firm that it is not gentle either.\n\nRead as ending, transformation and the clearing of ground. Reversed, clinging, or a change resisted past its time.",
+  "data": {
+   "arcana": "major",
+   "number": 13,
+   "upright": "ending, transformation, clearing",
+   "reversed": "clinging, stagnation, resisted change",
+   "keywords": "trump major arcana death"
+  }
+ },
+ {
+  "id": "tarot.14",
+  "kind": "tarot",
+  "name": "Temperance",
+  "glyph": "♐",
+  "sort": 14,
+  "tradition": "Tarot (major arcana)",
+  "summary": "Two things poured between two cups without spilling.",
+  "body": "An angel stands with one foot on land and one in water, mixing. Temperance in the old sense is not abstinence but proportion - the tempering of steel, the right blend.\n\nRead as balance, patience and synthesis. Reversed, excess, or ingredients that will not combine.",
+  "data": {
+   "arcana": "major",
+   "number": 14,
+   "upright": "balance, blending, patience",
+   "reversed": "excess, imbalance, discord",
+   "keywords": "trump major arcana temperance"
+  }
+ },
+ {
+  "id": "tarot.15",
+  "kind": "tarot",
+  "name": "The Devil",
+  "glyph": "♑",
+  "sort": 15,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The chains are loose enough to lift off.",
+  "body": "Two figures stand chained beneath a horned figure - and the chains hang wide over their heads. The card's argument is that the bondage is chosen and could be ended, which is what makes it uncomfortable.\n\nRead as compulsion, materialism, and the appetite one is not admitting to. Reversed, the beginning of release.",
+  "data": {
+   "arcana": "major",
+   "number": 15,
+   "upright": "compulsion, bondage, appetite",
+   "reversed": "release, recognition, breaking free",
+   "keywords": "trump major arcana the devil"
+  }
+ },
+ {
+  "id": "tarot.16",
+  "kind": "tarot",
+  "name": "The Tower",
+  "glyph": "♂",
+  "sort": 16,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The lightning does not ask whether the building was liked.",
+  "body": "A crown is blown off a tower and two figures fall. What comes down is what was built on something false, and the card is unusual in offering no way to soften it.\n\nRead as sudden collapse, revelation and forced change. Reversed, a disaster delayed, or one survived.",
+  "data": {
+   "arcana": "major",
+   "number": 16,
+   "upright": "collapse, revelation, upheaval",
+   "reversed": "delayed disaster, averted crisis, fear of change",
+   "keywords": "trump major arcana the tower"
+  }
+ },
+ {
+  "id": "tarot.17",
+  "kind": "tarot",
+  "name": "The Star",
+  "glyph": "♒",
+  "sort": 17,
+  "tradition": "Tarot (major arcana)",
+  "summary": "After the Tower, water poured out under an open sky.",
+  "body": "A naked figure kneels at a pool, one foot on land and one in water, emptying two vessels. It follows the Tower deliberately: this is what quiet looks like after something has been destroyed.\n\nRead as hope, renewal and clear seeing. Reversed, despair, or faith misplaced.\n\nCrowley moved this card from Tzaddi to Heh - 'Tzaddi is not the Star' - swapping it with the Emperor. Both attributions are recorded here.",
+  "data": {
+   "arcana": "major",
+   "number": 17,
+   "upright": "hope, renewal, serenity",
+   "reversed": "despair, disconnection, misplaced faith",
+   "keywords": "trump major arcana the star"
+  }
+ },
+ {
+  "id": "tarot.18",
+  "kind": "tarot",
+  "name": "The Moon",
+  "glyph": "♓",
+  "sort": 18,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The road between the towers, and what is in the water.",
+  "body": "A dog and a wolf howl at the moon; a crayfish crawls from the pool onto the path. Everything in the card is doubled or half-seen. Qoph is the back of the skull - the part that does not reason.\n\nRead as illusion, dream, anxiety and the unconscious. Reversed, confusion clearing, or a fear named at last.",
+  "data": {
+   "arcana": "major",
+   "number": 18,
+   "upright": "illusion, dream, anxiety",
+   "reversed": "clarity returning, fear named, deception exposed",
+   "keywords": "trump major arcana the moon"
+  }
+ },
+ {
+  "id": "tarot.19",
+  "kind": "tarot",
+  "name": "The Sun",
+  "glyph": "☉",
+  "sort": 19,
+  "tradition": "Tarot (major arcana)",
+  "summary": "Plain daylight, and nothing hidden in it.",
+  "body": "A child on a white horse under a face-on sun, sunflowers over a wall. The least ambiguous card in the deck, and the tradition treats its simplicity as the point rather than as naivety.\n\nRead as clarity, vitality, success and warmth. Reversed, a temporary cloud, or brightness that has become glare.",
+  "data": {
+   "arcana": "major",
+   "number": 19,
+   "upright": "clarity, joy, vitality",
+   "reversed": "temporary gloom, arrogance, burnout",
+   "keywords": "trump major arcana the sun"
+  }
+ },
+ {
+  "id": "tarot.20",
+  "kind": "tarot",
+  "name": "Judgement",
+  "glyph": "🜂",
+  "sort": 20,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The dead stand up, and the call was not from them.",
+  "body": "An angel sounds a trumpet and figures rise from their coffins with their arms open. The reckoning is a summons, not a verdict - the card is about answering.\n\nRead as awakening, absolution and a decision that gathers everything before it. Reversed, a call ignored, or self-judgement that will not lift.",
+  "data": {
+   "arcana": "major",
+   "number": 20,
+   "upright": "awakening, reckoning, absolution",
+   "reversed": "a call ignored, self-reproach, doubt",
+   "keywords": "trump major arcana judgement"
+  }
+ },
+ {
+  "id": "tarot.21",
+  "kind": "tarot",
+  "name": "The World",
+  "glyph": "♄",
+  "sort": 21,
+  "tradition": "Tarot (major arcana)",
+  "summary": "The circuit closed, and the four beasts still at the corners.",
+  "body": "A dancer inside a laurel wreath, with the man, eagle, bull and lion in the corners - the same four that surround the Wheel. Tav is the last letter and anciently a cross: a mark of completion.\n\nRead as completion, integration and arrival. Reversed, an ending not quite reached, or a circle that will not close.",
+  "data": {
+   "arcana": "major",
+   "number": 21,
+   "upright": "completion, integration, arrival",
+   "reversed": "incompletion, delay, a loose end",
+   "keywords": "trump major arcana the world"
+  }
+ },
+ {
+  "id": "tarot.wands.1",
+  "kind": "tarot",
+  "name": "Ace of Wands",
+  "glyph": "🜂",
+  "sort": 101,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Root of the Powers of Fire",
+  "body": "Root of the Powers of Fire.\n\nThe wands carry will, ambition, conflict and enterprise. The Aces are the root of their element, undivided and not yet spent.\n\nUpright: a spark, an offer, raw energy. Reversed: a false start, energy with nowhere to go.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 1,
+   "title": "Root of the Powers of Fire",
+   "upright": "a spark, an offer, raw energy",
+   "reversed": "a false start, energy with nowhere to go",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.2",
+  "kind": "tarot",
+  "name": "Two of Wands",
+  "glyph": "🜂",
+  "sort": 102,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Dominion",
+  "body": "Lord of Dominion.\n\nThe wands carry will, ambition, conflict and enterprise. The Golden Dawn places this card in the decan of Mars in Aries.\n\nUpright: planning, the view from the wall, first partnership. Reversed: hesitation, a plan that stays a plan.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 2,
+   "title": "Lord of Dominion",
+   "upright": "planning, the view from the wall, first partnership",
+   "reversed": "hesitation, a plan that stays a plan",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.3",
+  "kind": "tarot",
+  "name": "Three of Wands",
+  "glyph": "🜂",
+  "sort": 103,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Established Strength",
+  "body": "Lord of Established Strength.\n\nThe wands carry will, ambition, conflict and enterprise. The Golden Dawn places this card in the decan of Sun in Aries.\n\nUpright: expansion, ships sent out, waiting well. Reversed: delay, overreach, a return that disappoints.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 3,
+   "title": "Lord of Established Strength",
+   "upright": "expansion, ships sent out, waiting well",
+   "reversed": "delay, overreach, a return that disappoints",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.4",
+  "kind": "tarot",
+  "name": "Four of Wands",
+  "glyph": "🜂",
+  "sort": 104,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Perfected Work",
+  "body": "Lord of Perfected Work.\n\nThe wands carry will, ambition, conflict and enterprise. The Golden Dawn places this card in the decan of Venus in Aries.\n\nUpright: homecoming, celebration, the work standing. Reversed: a homecoming deferred, an unstable foundation.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 4,
+   "title": "Lord of Perfected Work",
+   "upright": "homecoming, celebration, the work standing",
+   "reversed": "a homecoming deferred, an unstable foundation",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.5",
+  "kind": "tarot",
+  "name": "Five of Wands",
+  "glyph": "🜂",
+  "sort": 105,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Strife",
+  "body": "Lord of Strife.\n\nThe wands carry will, ambition, conflict and enterprise. The Golden Dawn places this card in the decan of Saturn in Leo.\n\nUpright: friction, competition, everyone talking at once. Reversed: conflict avoided, or turned inward.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 5,
+   "title": "Lord of Strife",
+   "upright": "friction, competition, everyone talking at once",
+   "reversed": "conflict avoided, or turned inward",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.6",
+  "kind": "tarot",
+  "name": "Six of Wands",
+  "glyph": "🜂",
+  "sort": 106,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Victory",
+  "body": "Lord of Victory.\n\nThe wands carry will, ambition, conflict and enterprise. The Golden Dawn places this card in the decan of Jupiter in Leo.\n\nUpright: recognition, the ride home, public success. Reversed: a win that rings hollow, praise withheld.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 6,
+   "title": "Lord of Victory",
+   "upright": "recognition, the ride home, public success",
+   "reversed": "a win that rings hollow, praise withheld",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.7",
+  "kind": "tarot",
+  "name": "Seven of Wands",
+  "glyph": "🜂",
+  "sort": 107,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Valour",
+  "body": "Lord of Valour.\n\nThe wands carry will, ambition, conflict and enterprise. The Golden Dawn places this card in the decan of Mars in Leo.\n\nUpright: holding the high ground against many. Reversed: giving ground, exhaustion, overwhelm.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 7,
+   "title": "Lord of Valour",
+   "upright": "holding the high ground against many",
+   "reversed": "giving ground, exhaustion, overwhelm",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.8",
+  "kind": "tarot",
+  "name": "Eight of Wands",
+  "glyph": "🜂",
+  "sort": 108,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Swiftness",
+  "body": "Lord of Swiftness.\n\nThe wands carry will, ambition, conflict and enterprise. The Golden Dawn places this card in the decan of Mercury in Sagittarius.\n\nUpright: speed, messages, everything arriving at once. Reversed: delay, scattered effort, news held up.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 8,
+   "title": "Lord of Swiftness",
+   "upright": "speed, messages, everything arriving at once",
+   "reversed": "delay, scattered effort, news held up",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.9",
+  "kind": "tarot",
+  "name": "Nine of Wands",
+  "glyph": "🜂",
+  "sort": 109,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Great Strength",
+  "body": "Lord of Great Strength.\n\nThe wands carry will, ambition, conflict and enterprise. The Golden Dawn places this card in the decan of Moon in Sagittarius.\n\nUpright: wounded but still standing guard. Reversed: paranoia, a defence kept up too long.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 9,
+   "title": "Lord of Great Strength",
+   "upright": "wounded but still standing guard",
+   "reversed": "paranoia, a defence kept up too long",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.10",
+  "kind": "tarot",
+  "name": "Ten of Wands",
+  "glyph": "🜂",
+  "sort": 110,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Oppression",
+  "body": "Lord of Oppression.\n\nThe wands carry will, ambition, conflict and enterprise. The Golden Dawn places this card in the decan of Saturn in Sagittarius.\n\nUpright: carrying more than can be seen past. Reversed: putting it down, or collapsing under it.",
+  "data": {
+   "arcana": "minor",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "rank": 10,
+   "title": "Lord of Oppression",
+   "upright": "carrying more than can be seen past",
+   "reversed": "putting it down, or collapsing under it",
+   "keywords": "minor wands wands pip"
+  }
+ },
+ {
+  "id": "tarot.wands.page",
+  "kind": "tarot",
+  "name": "Page of Wands",
+  "glyph": "🜂",
+  "sort": 111,
+  "tradition": "Tarot (court cards)",
+  "summary": "Page of Wands: the student of the suit: curiosity, messages, beginning.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nPage of Wands is the student of the suit: curiosity, messages, beginning. The suit carries will, ambition, conflict and enterprise.\n\nThe Golden Dawn reads each court card as an element within an element - here Earth of Fire.",
+  "data": {
+   "arcana": "court",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "court": "page",
+   "upright": "the student of the suit: curiosity, messages, beginning",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court wands page person"
+  }
+ },
+ {
+  "id": "tarot.wands.knight",
+  "kind": "tarot",
+  "name": "Knight of Wands",
+  "glyph": "🜂",
+  "sort": 112,
+  "tradition": "Tarot (court cards)",
+  "summary": "Knight of Wands: the suit in motion: pursuit, extremity, going too far.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nKnight of Wands is the suit in motion: pursuit, extremity, going too far. The suit carries will, ambition, conflict and enterprise.\n\nThe Golden Dawn reads each court card as an element within an element - here Fire of Fire.",
+  "data": {
+   "arcana": "court",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "court": "knight",
+   "upright": "the suit in motion: pursuit, extremity, going too far",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court wands knight person"
+  }
+ },
+ {
+  "id": "tarot.wands.queen",
+  "kind": "tarot",
+  "name": "Queen of Wands",
+  "glyph": "🜂",
+  "sort": 113,
+  "tradition": "Tarot (court cards)",
+  "summary": "Queen of Wands: the suit turned inward: mastery by holding.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nQueen of Wands is the suit turned inward: mastery by holding. The suit carries will, ambition, conflict and enterprise.\n\nThe Golden Dawn reads each court card as an element within an element - here Water of Fire.",
+  "data": {
+   "arcana": "court",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "court": "queen",
+   "upright": "the suit turned inward: mastery by holding",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court wands queen person"
+  }
+ },
+ {
+  "id": "tarot.wands.king",
+  "kind": "tarot",
+  "name": "King of Wands",
+  "glyph": "🜂",
+  "sort": 114,
+  "tradition": "Tarot (court cards)",
+  "summary": "King of Wands: the suit turned outward: mastery by directing.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nKing of Wands is the suit turned outward: mastery by directing. The suit carries will, ambition, conflict and enterprise.\n\nThe Golden Dawn reads each court card as an element within an element - here Air of Fire.",
+  "data": {
+   "arcana": "court",
+   "suit": "wands",
+   "suit_name": "Wands",
+   "court": "king",
+   "upright": "the suit turned outward: mastery by directing",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court wands king person"
+  }
+ },
+ {
+  "id": "tarot.cups.1",
+  "kind": "tarot",
+  "name": "Ace of Cups",
+  "glyph": "🜄",
+  "sort": 121,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Root of the Powers of Water",
+  "body": "Root of the Powers of Water.\n\nThe cups carry feeling, relationship, imagination and loss. The Aces are the root of their element, undivided and not yet spent.\n\nUpright: an open heart, an offer of feeling. Reversed: feeling withheld, an emptied cup.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 1,
+   "title": "Root of the Powers of Water",
+   "upright": "an open heart, an offer of feeling",
+   "reversed": "feeling withheld, an emptied cup",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.2",
+  "kind": "tarot",
+  "name": "Two of Cups",
+  "glyph": "🜄",
+  "sort": 122,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Love",
+  "body": "Lord of Love.\n\nThe cups carry feeling, relationship, imagination and loss. The Golden Dawn places this card in the decan of Venus in Cancer.\n\nUpright: a meeting of equals, mutual regard. Reversed: imbalance, a bond that will not hold.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 2,
+   "title": "Lord of Love",
+   "upright": "a meeting of equals, mutual regard",
+   "reversed": "imbalance, a bond that will not hold",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.3",
+  "kind": "tarot",
+  "name": "Three of Cups",
+  "glyph": "🜄",
+  "sort": 123,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Abundance",
+  "body": "Lord of Abundance.\n\nThe cups carry feeling, relationship, imagination and loss. The Golden Dawn places this card in the decan of Mercury in Cancer.\n\nUpright: friendship, celebration, shared good fortune. Reversed: excess, gossip, a circle closing you out.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 3,
+   "title": "Lord of Abundance",
+   "upright": "friendship, celebration, shared good fortune",
+   "reversed": "excess, gossip, a circle closing you out",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.4",
+  "kind": "tarot",
+  "name": "Four of Cups",
+  "glyph": "🜄",
+  "sort": 124,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Blended Pleasure",
+  "body": "Lord of Blended Pleasure.\n\nThe cups carry feeling, relationship, imagination and loss. The Golden Dawn places this card in the decan of Moon in Cancer.\n\nUpright: dissatisfaction, the cup not noticed. Reversed: the offer finally seen, boredom lifting.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 4,
+   "title": "Lord of Blended Pleasure",
+   "upright": "dissatisfaction, the cup not noticed",
+   "reversed": "the offer finally seen, boredom lifting",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.5",
+  "kind": "tarot",
+  "name": "Five of Cups",
+  "glyph": "🜄",
+  "sort": 125,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Loss in Pleasure",
+  "body": "Lord of Loss in Pleasure.\n\nThe cups carry feeling, relationship, imagination and loss. The Golden Dawn places this card in the decan of Mars in Scorpio.\n\nUpright: grief fixed on what spilled. Reversed: turning round to see what did not.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 5,
+   "title": "Lord of Loss in Pleasure",
+   "upright": "grief fixed on what spilled",
+   "reversed": "turning round to see what did not",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.6",
+  "kind": "tarot",
+  "name": "Six of Cups",
+  "glyph": "🜄",
+  "sort": 126,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Pleasure",
+  "body": "Lord of Pleasure.\n\nThe cups carry feeling, relationship, imagination and loss. The Golden Dawn places this card in the decan of Sun in Scorpio.\n\nUpright: memory, sweetness, the past offered as a gift. Reversed: nostalgia as a place to live.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 6,
+   "title": "Lord of Pleasure",
+   "upright": "memory, sweetness, the past offered as a gift",
+   "reversed": "nostalgia as a place to live",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.7",
+  "kind": "tarot",
+  "name": "Seven of Cups",
+  "glyph": "🜄",
+  "sort": 127,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Illusionary Success",
+  "body": "Lord of Illusionary Success.\n\nThe cups carry feeling, relationship, imagination and loss. The Golden Dawn places this card in the decan of Venus in Scorpio.\n\nUpright: too many choices, none of them tested. Reversed: clarity, one cup chosen.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 7,
+   "title": "Lord of Illusionary Success",
+   "upright": "too many choices, none of them tested",
+   "reversed": "clarity, one cup chosen",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.8",
+  "kind": "tarot",
+  "name": "Eight of Cups",
+  "glyph": "🜄",
+  "sort": 128,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Abandoned Success",
+  "body": "Lord of Abandoned Success.\n\nThe cups carry feeling, relationship, imagination and loss. The Golden Dawn places this card in the decan of Saturn in Pisces.\n\nUpright: walking away from what was built. Reversed: returning, or refusing to leave.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 8,
+   "title": "Lord of Abandoned Success",
+   "upright": "walking away from what was built",
+   "reversed": "returning, or refusing to leave",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.9",
+  "kind": "tarot",
+  "name": "Nine of Cups",
+  "glyph": "🜄",
+  "sort": 129,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Material Happiness",
+  "body": "Lord of Material Happiness.\n\nThe cups carry feeling, relationship, imagination and loss. The Golden Dawn places this card in the decan of Jupiter in Pisces.\n\nUpright: satisfaction, the wish as it was worded. Reversed: smugness, a wish that satisfied nothing.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 9,
+   "title": "Lord of Material Happiness",
+   "upright": "satisfaction, the wish as it was worded",
+   "reversed": "smugness, a wish that satisfied nothing",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.10",
+  "kind": "tarot",
+  "name": "Ten of Cups",
+  "glyph": "🜄",
+  "sort": 130,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Perfected Success",
+  "body": "Lord of Perfected Success.\n\nThe cups carry feeling, relationship, imagination and loss. The Golden Dawn places this card in the decan of Mars in Pisces.\n\nUpright: the whole thing, arrived at together. Reversed: a picture kept up for appearance.",
+  "data": {
+   "arcana": "minor",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "rank": 10,
+   "title": "Lord of Perfected Success",
+   "upright": "the whole thing, arrived at together",
+   "reversed": "a picture kept up for appearance",
+   "keywords": "minor cups cups pip"
+  }
+ },
+ {
+  "id": "tarot.cups.page",
+  "kind": "tarot",
+  "name": "Page of Cups",
+  "glyph": "🜄",
+  "sort": 131,
+  "tradition": "Tarot (court cards)",
+  "summary": "Page of Cups: the student of the suit: curiosity, messages, beginning.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nPage of Cups is the student of the suit: curiosity, messages, beginning. The suit carries feeling, relationship, imagination and loss.\n\nThe Golden Dawn reads each court card as an element within an element - here Earth of Water.",
+  "data": {
+   "arcana": "court",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "court": "page",
+   "upright": "the student of the suit: curiosity, messages, beginning",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court cups page person"
+  }
+ },
+ {
+  "id": "tarot.cups.knight",
+  "kind": "tarot",
+  "name": "Knight of Cups",
+  "glyph": "🜄",
+  "sort": 132,
+  "tradition": "Tarot (court cards)",
+  "summary": "Knight of Cups: the suit in motion: pursuit, extremity, going too far.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nKnight of Cups is the suit in motion: pursuit, extremity, going too far. The suit carries feeling, relationship, imagination and loss.\n\nThe Golden Dawn reads each court card as an element within an element - here Fire of Water.",
+  "data": {
+   "arcana": "court",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "court": "knight",
+   "upright": "the suit in motion: pursuit, extremity, going too far",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court cups knight person"
+  }
+ },
+ {
+  "id": "tarot.cups.queen",
+  "kind": "tarot",
+  "name": "Queen of Cups",
+  "glyph": "🜄",
+  "sort": 133,
+  "tradition": "Tarot (court cards)",
+  "summary": "Queen of Cups: the suit turned inward: mastery by holding.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nQueen of Cups is the suit turned inward: mastery by holding. The suit carries feeling, relationship, imagination and loss.\n\nThe Golden Dawn reads each court card as an element within an element - here Water of Water.",
+  "data": {
+   "arcana": "court",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "court": "queen",
+   "upright": "the suit turned inward: mastery by holding",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court cups queen person"
+  }
+ },
+ {
+  "id": "tarot.cups.king",
+  "kind": "tarot",
+  "name": "King of Cups",
+  "glyph": "🜄",
+  "sort": 134,
+  "tradition": "Tarot (court cards)",
+  "summary": "King of Cups: the suit turned outward: mastery by directing.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nKing of Cups is the suit turned outward: mastery by directing. The suit carries feeling, relationship, imagination and loss.\n\nThe Golden Dawn reads each court card as an element within an element - here Air of Water.",
+  "data": {
+   "arcana": "court",
+   "suit": "cups",
+   "suit_name": "Cups",
+   "court": "king",
+   "upright": "the suit turned outward: mastery by directing",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court cups king person"
+  }
+ },
+ {
+  "id": "tarot.swords.1",
+  "kind": "tarot",
+  "name": "Ace of Swords",
+  "glyph": "🜁",
+  "sort": 141,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Root of the Powers of Air",
+  "body": "Root of the Powers of Air.\n\nThe swords carry thought, speech, division and trouble. The Aces are the root of their element, undivided and not yet spent.\n\nUpright: the cutting insight, the truth said plainly. Reversed: cruelty, clarity used as a weapon.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 1,
+   "title": "Root of the Powers of Air",
+   "upright": "the cutting insight, the truth said plainly",
+   "reversed": "cruelty, clarity used as a weapon",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.2",
+  "kind": "tarot",
+  "name": "Two of Swords",
+  "glyph": "🜁",
+  "sort": 142,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Peace Restored",
+  "body": "Lord of Peace Restored.\n\nThe swords carry thought, speech, division and trouble. The Golden Dawn places this card in the decan of Moon in Libra.\n\nUpright: stalemate held by refusing to look. Reversed: the blindfold off, a decision forced.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 2,
+   "title": "Lord of Peace Restored",
+   "upright": "stalemate held by refusing to look",
+   "reversed": "the blindfold off, a decision forced",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.3",
+  "kind": "tarot",
+  "name": "Three of Swords",
+  "glyph": "🜁",
+  "sort": 143,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Sorrow",
+  "body": "Lord of Sorrow.\n\nThe swords carry thought, speech, division and trouble. The Golden Dawn places this card in the decan of Saturn in Libra.\n\nUpright: grief that was told the truth. Reversed: the beginning of recovery, or grief nursed.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 3,
+   "title": "Lord of Sorrow",
+   "upright": "grief that was told the truth",
+   "reversed": "the beginning of recovery, or grief nursed",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.4",
+  "kind": "tarot",
+  "name": "Four of Swords",
+  "glyph": "🜁",
+  "sort": 144,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Rest from Strife",
+  "body": "Lord of Rest from Strife.\n\nThe swords carry thought, speech, division and trouble. The Golden Dawn places this card in the decan of Jupiter in Libra.\n\nUpright: rest, retreat, deliberate stillness. Reversed: restlessness, or a rest that became avoidance.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 4,
+   "title": "Lord of Rest from Strife",
+   "upright": "rest, retreat, deliberate stillness",
+   "reversed": "restlessness, or a rest that became avoidance",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.5",
+  "kind": "tarot",
+  "name": "Five of Swords",
+  "glyph": "🜁",
+  "sort": 145,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Defeat",
+  "body": "Lord of Defeat.\n\nThe swords carry thought, speech, division and trouble. The Golden Dawn places this card in the decan of Venus in Aquarius.\n\nUpright: winning at a cost to everyone. Reversed: the cost counted, or an apology owed.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 5,
+   "title": "Lord of Defeat",
+   "upright": "winning at a cost to everyone",
+   "reversed": "the cost counted, or an apology owed",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.6",
+  "kind": "tarot",
+  "name": "Six of Swords",
+  "glyph": "🜁",
+  "sort": 146,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Earned Success",
+  "body": "Lord of Earned Success.\n\nThe swords carry thought, speech, division and trouble. The Golden Dawn places this card in the decan of Mercury in Aquarius.\n\nUpright: passage to calmer water, taken sadly. Reversed: a crossing refused, baggage carried over.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 6,
+   "title": "Lord of Earned Success",
+   "upright": "passage to calmer water, taken sadly",
+   "reversed": "a crossing refused, baggage carried over",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.7",
+  "kind": "tarot",
+  "name": "Seven of Swords",
+  "glyph": "🜁",
+  "sort": 147,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Unstable Effort",
+  "body": "Lord of Unstable Effort.\n\nThe swords carry thought, speech, division and trouble. The Golden Dawn places this card in the decan of Moon in Aquarius.\n\nUpright: taking what will not be given, going alone. Reversed: confession, or being caught.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 7,
+   "title": "Lord of Unstable Effort",
+   "upright": "taking what will not be given, going alone",
+   "reversed": "confession, or being caught",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.8",
+  "kind": "tarot",
+  "name": "Eight of Swords",
+  "glyph": "🜁",
+  "sort": 148,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Shortened Force",
+  "body": "Lord of Shortened Force.\n\nThe swords carry thought, speech, division and trouble. The Golden Dawn places this card in the decan of Jupiter in Gemini.\n\nUpright: bound by a story about the situation. Reversed: the binding loosening, a way out seen.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 8,
+   "title": "Lord of Shortened Force",
+   "upright": "bound by a story about the situation",
+   "reversed": "the binding loosening, a way out seen",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.9",
+  "kind": "tarot",
+  "name": "Nine of Swords",
+  "glyph": "🜁",
+  "sort": 149,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Despair and Cruelty",
+  "body": "Lord of Despair and Cruelty.\n\nThe swords carry thought, speech, division and trouble. The Golden Dawn places this card in the decan of Mars in Gemini.\n\nUpright: the sleepless hours, dread out of proportion. Reversed: dawn, help asked for at last.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 9,
+   "title": "Lord of Despair and Cruelty",
+   "upright": "the sleepless hours, dread out of proportion",
+   "reversed": "dawn, help asked for at last",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.10",
+  "kind": "tarot",
+  "name": "Ten of Swords",
+  "glyph": "🜁",
+  "sort": 150,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Ruin",
+  "body": "Lord of Ruin.\n\nThe swords carry thought, speech, division and trouble. The Golden Dawn places this card in the decan of Sun in Gemini.\n\nUpright: the worst of it, and the end of it. Reversed: survival, the slow return.",
+  "data": {
+   "arcana": "minor",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "rank": 10,
+   "title": "Lord of Ruin",
+   "upright": "the worst of it, and the end of it",
+   "reversed": "survival, the slow return",
+   "keywords": "minor swords swords pip"
+  }
+ },
+ {
+  "id": "tarot.swords.page",
+  "kind": "tarot",
+  "name": "Page of Swords",
+  "glyph": "🜁",
+  "sort": 151,
+  "tradition": "Tarot (court cards)",
+  "summary": "Page of Swords: the student of the suit: curiosity, messages, beginning.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nPage of Swords is the student of the suit: curiosity, messages, beginning. The suit carries thought, speech, division and trouble.\n\nThe Golden Dawn reads each court card as an element within an element - here Earth of Air.",
+  "data": {
+   "arcana": "court",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "court": "page",
+   "upright": "the student of the suit: curiosity, messages, beginning",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court swords page person"
+  }
+ },
+ {
+  "id": "tarot.swords.knight",
+  "kind": "tarot",
+  "name": "Knight of Swords",
+  "glyph": "🜁",
+  "sort": 152,
+  "tradition": "Tarot (court cards)",
+  "summary": "Knight of Swords: the suit in motion: pursuit, extremity, going too far.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nKnight of Swords is the suit in motion: pursuit, extremity, going too far. The suit carries thought, speech, division and trouble.\n\nThe Golden Dawn reads each court card as an element within an element - here Fire of Air.",
+  "data": {
+   "arcana": "court",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "court": "knight",
+   "upright": "the suit in motion: pursuit, extremity, going too far",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court swords knight person"
+  }
+ },
+ {
+  "id": "tarot.swords.queen",
+  "kind": "tarot",
+  "name": "Queen of Swords",
+  "glyph": "🜁",
+  "sort": 153,
+  "tradition": "Tarot (court cards)",
+  "summary": "Queen of Swords: the suit turned inward: mastery by holding.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nQueen of Swords is the suit turned inward: mastery by holding. The suit carries thought, speech, division and trouble.\n\nThe Golden Dawn reads each court card as an element within an element - here Water of Air.",
+  "data": {
+   "arcana": "court",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "court": "queen",
+   "upright": "the suit turned inward: mastery by holding",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court swords queen person"
+  }
+ },
+ {
+  "id": "tarot.swords.king",
+  "kind": "tarot",
+  "name": "King of Swords",
+  "glyph": "🜁",
+  "sort": 154,
+  "tradition": "Tarot (court cards)",
+  "summary": "King of Swords: the suit turned outward: mastery by directing.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nKing of Swords is the suit turned outward: mastery by directing. The suit carries thought, speech, division and trouble.\n\nThe Golden Dawn reads each court card as an element within an element - here Air of Air.",
+  "data": {
+   "arcana": "court",
+   "suit": "swords",
+   "suit_name": "Swords",
+   "court": "king",
+   "upright": "the suit turned outward: mastery by directing",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court swords king person"
+  }
+ },
+ {
+  "id": "tarot.pentacles.1",
+  "kind": "tarot",
+  "name": "Ace of Pentacles",
+  "glyph": "🜃",
+  "sort": 161,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Root of the Powers of Earth",
+  "body": "Root of the Powers of Earth.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Aces are the root of their element, undivided and not yet spent.\n\nUpright: an opportunity with substance in it. Reversed: a chance missed, or a false economy.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 1,
+   "title": "Root of the Powers of Earth",
+   "upright": "an opportunity with substance in it",
+   "reversed": "a chance missed, or a false economy",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.2",
+  "kind": "tarot",
+  "name": "Two of Pentacles",
+  "glyph": "🜃",
+  "sort": 162,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Harmonious Change",
+  "body": "Lord of Harmonious Change.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Golden Dawn places this card in the decan of Jupiter in Capricorn.\n\nUpright: juggling, cashflow, adaptable balance. Reversed: dropping one, overcommitment.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 2,
+   "title": "Lord of Harmonious Change",
+   "upright": "juggling, cashflow, adaptable balance",
+   "reversed": "dropping one, overcommitment",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.3",
+  "kind": "tarot",
+  "name": "Three of Pentacles",
+  "glyph": "🜃",
+  "sort": 163,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Material Works",
+  "body": "Lord of Material Works.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Golden Dawn places this card in the decan of Mars in Capricorn.\n\nUpright: craft, collaboration, work done properly. Reversed: poor workmanship, working at cross purposes.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 3,
+   "title": "Lord of Material Works",
+   "upright": "craft, collaboration, work done properly",
+   "reversed": "poor workmanship, working at cross purposes",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.4",
+  "kind": "tarot",
+  "name": "Four of Pentacles",
+  "glyph": "🜃",
+  "sort": 164,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Earthly Power",
+  "body": "Lord of Earthly Power.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Golden Dawn places this card in the decan of Sun in Capricorn.\n\nUpright: holding on, security by grip. Reversed: hoarding, or a grip finally opened.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 4,
+   "title": "Lord of Earthly Power",
+   "upright": "holding on, security by grip",
+   "reversed": "hoarding, or a grip finally opened",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.5",
+  "kind": "tarot",
+  "name": "Five of Pentacles",
+  "glyph": "🜃",
+  "sort": 165,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Material Trouble",
+  "body": "Lord of Material Trouble.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Golden Dawn places this card in the decan of Mercury in Taurus.\n\nUpright: cold outside the lit window. Reversed: help found, the door opened.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 5,
+   "title": "Lord of Material Trouble",
+   "upright": "cold outside the lit window",
+   "reversed": "help found, the door opened",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.6",
+  "kind": "tarot",
+  "name": "Six of Pentacles",
+  "glyph": "🜃",
+  "sort": 166,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Material Success",
+  "body": "Lord of Material Success.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Golden Dawn places this card in the decan of Moon in Taurus.\n\nUpright: giving and receiving, with the scales showing. Reversed: strings attached, an unequal exchange.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 6,
+   "title": "Lord of Material Success",
+   "upright": "giving and receiving, with the scales showing",
+   "reversed": "strings attached, an unequal exchange",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.7",
+  "kind": "tarot",
+  "name": "Seven of Pentacles",
+  "glyph": "🜃",
+  "sort": 167,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Success Unfulfilled",
+  "body": "Lord of Success Unfulfilled.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Golden Dawn places this card in the decan of Saturn in Taurus.\n\nUpright: the pause to assess what has grown. Reversed: impatience, effort in the wrong field.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 7,
+   "title": "Lord of Success Unfulfilled",
+   "upright": "the pause to assess what has grown",
+   "reversed": "impatience, effort in the wrong field",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.8",
+  "kind": "tarot",
+  "name": "Eight of Pentacles",
+  "glyph": "🜃",
+  "sort": 168,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Prudence",
+  "body": "Lord of Prudence.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Golden Dawn places this card in the decan of Sun in Virgo.\n\nUpright: apprenticeship, repetition, getting better. Reversed: drudgery, or skill without care.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 8,
+   "title": "Lord of Prudence",
+   "upright": "apprenticeship, repetition, getting better",
+   "reversed": "drudgery, or skill without care",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.9",
+  "kind": "tarot",
+  "name": "Nine of Pentacles",
+  "glyph": "🜃",
+  "sort": 169,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Material Gain",
+  "body": "Lord of Material Gain.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Golden Dawn places this card in the decan of Venus in Virgo.\n\nUpright: self-sufficiency, an earned garden. Reversed: dependence, or wealth without ease.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 9,
+   "title": "Lord of Material Gain",
+   "upright": "self-sufficiency, an earned garden",
+   "reversed": "dependence, or wealth without ease",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.10",
+  "kind": "tarot",
+  "name": "Ten of Pentacles",
+  "glyph": "🜃",
+  "sort": 170,
+  "tradition": "Tarot (minor arcana)",
+  "summary": "Lord of Wealth",
+  "body": "Lord of Wealth.\n\nThe pentacles carry work, money, body and the slow accumulation of things. The Golden Dawn places this card in the decan of Mercury in Virgo.\n\nUpright: inheritance, family, the long view. Reversed: a legacy contested, roots pulled up.",
+  "data": {
+   "arcana": "minor",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "rank": 10,
+   "title": "Lord of Wealth",
+   "upright": "inheritance, family, the long view",
+   "reversed": "a legacy contested, roots pulled up",
+   "keywords": "minor pentacles pentacles pip"
+  }
+ },
+ {
+  "id": "tarot.pentacles.page",
+  "kind": "tarot",
+  "name": "Page of Pentacles",
+  "glyph": "🜃",
+  "sort": 171,
+  "tradition": "Tarot (court cards)",
+  "summary": "Page of Pentacles: the student of the suit: curiosity, messages, beginning.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nPage of Pentacles is the student of the suit: curiosity, messages, beginning. The suit carries work, money, body and the slow accumulation of things.\n\nThe Golden Dawn reads each court card as an element within an element - here Earth of Earth.",
+  "data": {
+   "arcana": "court",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "court": "page",
+   "upright": "the student of the suit: curiosity, messages, beginning",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court pentacles page person"
+  }
+ },
+ {
+  "id": "tarot.pentacles.knight",
+  "kind": "tarot",
+  "name": "Knight of Pentacles",
+  "glyph": "🜃",
+  "sort": 172,
+  "tradition": "Tarot (court cards)",
+  "summary": "Knight of Pentacles: the suit in motion: pursuit, extremity, going too far.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nKnight of Pentacles is the suit in motion: pursuit, extremity, going too far. The suit carries work, money, body and the slow accumulation of things.\n\nThe Golden Dawn reads each court card as an element within an element - here Fire of Earth.",
+  "data": {
+   "arcana": "court",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "court": "knight",
+   "upright": "the suit in motion: pursuit, extremity, going too far",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court pentacles knight person"
+  }
+ },
+ {
+  "id": "tarot.pentacles.queen",
+  "kind": "tarot",
+  "name": "Queen of Pentacles",
+  "glyph": "🜃",
+  "sort": 173,
+  "tradition": "Tarot (court cards)",
+  "summary": "Queen of Pentacles: the suit turned inward: mastery by holding.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nQueen of Pentacles is the suit turned inward: mastery by holding. The suit carries work, money, body and the slow accumulation of things.\n\nThe Golden Dawn reads each court card as an element within an element - here Water of Earth.",
+  "data": {
+   "arcana": "court",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "court": "queen",
+   "upright": "the suit turned inward: mastery by holding",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court pentacles queen person"
+  }
+ },
+ {
+  "id": "tarot.pentacles.king",
+  "kind": "tarot",
+  "name": "King of Pentacles",
+  "glyph": "🜃",
+  "sort": 174,
+  "tradition": "Tarot (court cards)",
+  "summary": "King of Pentacles: the suit turned outward: mastery by directing.",
+  "body": "The court cards are usually read either as people or as postures one can take.\n\nKing of Pentacles is the suit turned outward: mastery by directing. The suit carries work, money, body and the slow accumulation of things.\n\nThe Golden Dawn reads each court card as an element within an element - here Air of Earth.",
+  "data": {
+   "arcana": "court",
+   "suit": "pentacles",
+   "suit_name": "Pentacles",
+   "court": "king",
+   "upright": "the suit turned outward: mastery by directing",
+   "reversed": "the same qualities turned unreliable or overplayed",
+   "keywords": "court pentacles king person"
+  }
+ }
+]

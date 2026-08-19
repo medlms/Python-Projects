@@ -13,6 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from symbolism.core import db, seed
 from symbolism.core.layout import chip, card, kind_label, page, section
 from symbolism.core.web import Response, Router, esc, redirect, serve
+from symbolism.modules import iching, runes, tarot, tree
 
 router = Router()
 
@@ -315,6 +316,10 @@ def static_file(req):
     ctype = types.get(os.path.splitext(name)[1], "application/octet-stream")
     with open(path, "rb") as handle:
         return Response(handle.read(), content_type="%s; charset=utf-8" % ctype)
+
+
+for module in (tarot, iching, runes, tree):
+    module.register(router, conn)
 
 
 def not_found():

@@ -1,0 +1,1730 @@
+[
+ {
+  "id": "hexagram.1",
+  "kind": "hexagram",
+  "name": "1. The Creative",
+  "glyph": "䷀",
+  "sort": 1,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Sustained, tireless initiative.",
+  "body": "Qian over Qian: heaven above, heaven below.\n\nSustained, tireless initiative. Success through persistence, not force.\n\nThe upper trigram Qian (☰) is the Creative; the lower trigram Qian (☰) is the Creative.",
+  "data": {
+   "number": 1,
+   "pinyin": "Qian",
+   "english": "The Creative",
+   "lines": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lower": "qian",
+   "upper": "qian",
+   "judgement": "Sustained, tireless initiative. Success through persistence, not force.",
+   "keywords": "hexagram Qian The Creative heaven heaven"
+  }
+ },
+ {
+  "id": "hexagram.2",
+  "kind": "hexagram",
+  "name": "2. The Receptive",
+  "glyph": "䷁",
+  "sort": 2,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Yielding that carries everything.",
+  "body": "Kun over Kun: earth above, earth below.\n\nYielding that carries everything. Follow rather than lead, and arrive.\n\nThe upper trigram Kun (☷) is the Receptive; the lower trigram Kun (☷) is the Receptive.",
+  "data": {
+   "number": 2,
+   "pinyin": "Kun",
+   "english": "The Receptive",
+   "lines": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lower": "kun",
+   "upper": "kun",
+   "judgement": "Yielding that carries everything. Follow rather than lead, and arrive.",
+   "keywords": "hexagram Kun The Receptive earth earth"
+  }
+ },
+ {
+  "id": "hexagram.3",
+  "kind": "hexagram",
+  "name": "3. Difficulty at the Beginning",
+  "glyph": "䷂",
+  "sort": 3,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The first sprout pushing through hard ground.",
+  "body": "Kan over Zhen: water above, thunder below.\n\nThe first sprout pushing through hard ground. Confusion is normal here; get help.\n\nThe upper trigram Kan (☵) is the Abysmal; the lower trigram Zhen (☳) is the Arousing.",
+  "data": {
+   "number": 3,
+   "pinyin": "Zhun",
+   "english": "Difficulty at the Beginning",
+   "lines": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "lower": "zhen",
+   "upper": "kan",
+   "judgement": "The first sprout pushing through hard ground. Confusion is normal here; get help.",
+   "keywords": "hexagram Zhun Difficulty at the Beginning thunder water"
+  }
+ },
+ {
+  "id": "hexagram.4",
+  "kind": "hexagram",
+  "name": "4. Youthful Folly",
+  "glyph": "䷃",
+  "sort": 4,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The student must come to the teacher, not the reverse.",
+  "body": "Gen over Kan: mountain above, water below.\n\nThe student must come to the teacher, not the reverse. Ask once, sincerely.\n\nThe upper trigram Gen (☶) is Keeping Still; the lower trigram Kan (☵) is the Abysmal.",
+  "data": {
+   "number": 4,
+   "pinyin": "Meng",
+   "english": "Youthful Folly",
+   "lines": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "lower": "kan",
+   "upper": "gen",
+   "judgement": "The student must come to the teacher, not the reverse. Ask once, sincerely.",
+   "keywords": "hexagram Meng Youthful Folly water mountain"
+  }
+ },
+ {
+  "id": "hexagram.5",
+  "kind": "hexagram",
+  "name": "5. Waiting",
+  "glyph": "䷄",
+  "sort": 5,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Danger ahead, and nothing to do but wait well.",
+  "body": "Kan over Qian: water above, heaven below.\n\nDanger ahead, and nothing to do but wait well. Eat, drink, keep your strength.\n\nThe upper trigram Kan (☵) is the Abysmal; the lower trigram Qian (☰) is the Creative.",
+  "data": {
+   "number": 5,
+   "pinyin": "Xu",
+   "english": "Waiting",
+   "lines": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "lower": "qian",
+   "upper": "kan",
+   "judgement": "Danger ahead, and nothing to do but wait well. Eat, drink, keep your strength.",
+   "keywords": "hexagram Xu Waiting heaven water"
+  }
+ },
+ {
+  "id": "hexagram.6",
+  "kind": "hexagram",
+  "name": "6. Conflict",
+  "glyph": "䷅",
+  "sort": 6,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "A dispute you may win and still lose by.",
+  "body": "Qian over Kan: heaven above, water below.\n\nA dispute you may win and still lose by. Meet the great man; do not cross the water.\n\nThe upper trigram Qian (☰) is the Creative; the lower trigram Kan (☵) is the Abysmal.",
+  "data": {
+   "number": 6,
+   "pinyin": "Song",
+   "english": "Conflict",
+   "lines": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "lower": "kan",
+   "upper": "qian",
+   "judgement": "A dispute you may win and still lose by. Meet the great man; do not cross the water.",
+   "keywords": "hexagram Song Conflict water heaven"
+  }
+ },
+ {
+  "id": "hexagram.7",
+  "kind": "hexagram",
+  "name": "7. The Army",
+  "glyph": "䷆",
+  "sort": 7,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Discipline under a leader people trust.",
+  "body": "Kun over Kan: earth above, water below.\n\nDiscipline under a leader people trust. Organised force, used sparingly.\n\nThe upper trigram Kun (☷) is the Receptive; the lower trigram Kan (☵) is the Abysmal.",
+  "data": {
+   "number": 7,
+   "pinyin": "Shi",
+   "english": "The Army",
+   "lines": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lower": "kan",
+   "upper": "kun",
+   "judgement": "Discipline under a leader people trust. Organised force, used sparingly.",
+   "keywords": "hexagram Shi The Army water earth"
+  }
+ },
+ {
+  "id": "hexagram.8",
+  "kind": "hexagram",
+  "name": "8. Holding Together",
+  "glyph": "䷇",
+  "sort": 8,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Union around a centre.",
+  "body": "Kan over Kun: water above, earth below.\n\nUnion around a centre. Join early or not at all; latecomers meet misfortune.\n\nThe upper trigram Kan (☵) is the Abysmal; the lower trigram Kun (☷) is the Receptive.",
+  "data": {
+   "number": 8,
+   "pinyin": "Bi",
+   "english": "Holding Together",
+   "lines": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "lower": "kun",
+   "upper": "kan",
+   "judgement": "Union around a centre. Join early or not at all; latecomers meet misfortune.",
+   "keywords": "hexagram Bi Holding Together earth water"
+  }
+ },
+ {
+  "id": "hexagram.9",
+  "kind": "hexagram",
+  "name": "9. The Taming Power of the Small",
+  "glyph": "䷈",
+  "sort": 9,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Restraint by gentle, repeated means.",
+  "body": "Xun over Qian: wind above, heaven below.\n\nRestraint by gentle, repeated means. Dense clouds, no rain yet.\n\nThe upper trigram Xun (☴) is the Gentle; the lower trigram Qian (☰) is the Creative.",
+  "data": {
+   "number": 9,
+   "pinyin": "Xiao Chu",
+   "english": "The Taming Power of the Small",
+   "lines": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "lower": "qian",
+   "upper": "xun",
+   "judgement": "Restraint by gentle, repeated means. Dense clouds, no rain yet.",
+   "keywords": "hexagram Xiao Chu The Taming Power of the Small heaven wind"
+  }
+ },
+ {
+  "id": "hexagram.10",
+  "kind": "hexagram",
+  "name": "10. Treading",
+  "glyph": "䷉",
+  "sort": 10,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Walking on the tiger's tail.",
+  "body": "Qian over Dui: heaven above, lake below.\n\nWalking on the tiger's tail. Correct conduct in a dangerous position.\n\nThe upper trigram Qian (☰) is the Creative; the lower trigram Dui (☱) is the Joyous.",
+  "data": {
+   "number": 10,
+   "pinyin": "Lu",
+   "english": "Treading",
+   "lines": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1
+   ],
+   "lower": "dui",
+   "upper": "qian",
+   "judgement": "Walking on the tiger's tail. Correct conduct in a dangerous position.",
+   "keywords": "hexagram Lu Treading lake heaven"
+  }
+ },
+ {
+  "id": "hexagram.11",
+  "kind": "hexagram",
+  "name": "11. Peace",
+  "glyph": "䷊",
+  "sort": 11,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Heaven below, earth above: the exchange that makes things grow.",
+  "body": "Kun over Qian: earth above, heaven below.\n\nHeaven below, earth above: the exchange that makes things grow. A good season.\n\nThe upper trigram Kun (☷) is the Receptive; the lower trigram Qian (☰) is the Creative.",
+  "data": {
+   "number": 11,
+   "pinyin": "Tai",
+   "english": "Peace",
+   "lines": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "lower": "qian",
+   "upper": "kun",
+   "judgement": "Heaven below, earth above: the exchange that makes things grow. A good season.",
+   "keywords": "hexagram Tai Peace heaven earth"
+  }
+ },
+ {
+  "id": "hexagram.12",
+  "kind": "hexagram",
+  "name": "12. Standstill",
+  "glyph": "䷋",
+  "sort": 12,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The opposite of Peace.",
+  "body": "Qian over Kun: heaven above, earth below.\n\nThe opposite of Peace. Nothing communicates; withdraw and keep your integrity.\n\nThe upper trigram Qian (☰) is the Creative; the lower trigram Kun (☷) is the Receptive.",
+  "data": {
+   "number": 12,
+   "pinyin": "Pi",
+   "english": "Standstill",
+   "lines": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "lower": "kun",
+   "upper": "qian",
+   "judgement": "The opposite of Peace. Nothing communicates; withdraw and keep your integrity.",
+   "keywords": "hexagram Pi Standstill earth heaven"
+  }
+ },
+ {
+  "id": "hexagram.13",
+  "kind": "hexagram",
+  "name": "13. Fellowship with Men",
+  "glyph": "䷌",
+  "sort": 13,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Association in the open, on shared principles rather than private ties.",
+  "body": "Qian over Li: heaven above, fire below.\n\nAssociation in the open, on shared principles rather than private ties.\n\nThe upper trigram Qian (☰) is the Creative; the lower trigram Li (☲) is the Clinging.",
+  "data": {
+   "number": 13,
+   "pinyin": "Tong Ren",
+   "english": "Fellowship with Men",
+   "lines": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lower": "li",
+   "upper": "qian",
+   "judgement": "Association in the open, on shared principles rather than private ties.",
+   "keywords": "hexagram Tong Ren Fellowship with Men fire heaven"
+  }
+ },
+ {
+  "id": "hexagram.14",
+  "kind": "hexagram",
+  "name": "14. Possession in Great Measure",
+  "glyph": "䷍",
+  "sort": 14,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Great holdings held modestly.",
+  "body": "Li over Qian: fire above, heaven below.\n\nGreat holdings held modestly. Suppress the bad, further the good.\n\nThe upper trigram Li (☲) is the Clinging; the lower trigram Qian (☰) is the Creative.",
+  "data": {
+   "number": 14,
+   "pinyin": "Da You",
+   "english": "Possession in Great Measure",
+   "lines": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "lower": "qian",
+   "upper": "li",
+   "judgement": "Great holdings held modestly. Suppress the bad, further the good.",
+   "keywords": "hexagram Da You Possession in Great Measure heaven fire"
+  }
+ },
+ {
+  "id": "hexagram.15",
+  "kind": "hexagram",
+  "name": "15. Modesty",
+  "glyph": "䷎",
+  "sort": 15,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "A mountain inside the earth.",
+  "body": "Kun over Gen: earth above, mountain below.\n\nA mountain inside the earth. What is high made low endures.\n\nThe upper trigram Kun (☷) is the Receptive; the lower trigram Gen (☶) is Keeping Still.",
+  "data": {
+   "number": 15,
+   "pinyin": "Qian",
+   "english": "Modesty",
+   "lines": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "lower": "gen",
+   "upper": "kun",
+   "judgement": "A mountain inside the earth. What is high made low endures.",
+   "keywords": "hexagram Qian Modesty mountain earth"
+  }
+ },
+ {
+  "id": "hexagram.16",
+  "kind": "hexagram",
+  "name": "16. Enthusiasm",
+  "glyph": "䷏",
+  "sort": 16,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Music, movement, willing followers.",
+  "body": "Zhen over Kun: thunder above, earth below.\n\nMusic, movement, willing followers. Set things going and let them run.\n\nThe upper trigram Zhen (☳) is the Arousing; the lower trigram Kun (☷) is the Receptive.",
+  "data": {
+   "number": 16,
+   "pinyin": "Yu",
+   "english": "Enthusiasm",
+   "lines": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "lower": "kun",
+   "upper": "zhen",
+   "judgement": "Music, movement, willing followers. Set things going and let them run.",
+   "keywords": "hexagram Yu Enthusiasm earth thunder"
+  }
+ },
+ {
+  "id": "hexagram.17",
+  "kind": "hexagram",
+  "name": "17. Following",
+  "glyph": "䷐",
+  "sort": 17,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "To be followed one must first know how to serve.",
+  "body": "Dui over Zhen: lake above, thunder below.\n\nTo be followed one must first know how to serve. Adapt to the time.\n\nThe upper trigram Dui (☱) is the Joyous; the lower trigram Zhen (☳) is the Arousing.",
+  "data": {
+   "number": 17,
+   "pinyin": "Sui",
+   "english": "Following",
+   "lines": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "lower": "zhen",
+   "upper": "dui",
+   "judgement": "To be followed one must first know how to serve. Adapt to the time.",
+   "keywords": "hexagram Sui Following thunder lake"
+  }
+ },
+ {
+  "id": "hexagram.18",
+  "kind": "hexagram",
+  "name": "18. Work on What Has Been Spoiled",
+  "glyph": "䷑",
+  "sort": 18,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Decay from long neglect.",
+  "body": "Gen over Xun: mountain above, wind below.\n\nDecay from long neglect. Repair is possible, and it starts with the cause.\n\nThe upper trigram Gen (☶) is Keeping Still; the lower trigram Xun (☴) is the Gentle.",
+  "data": {
+   "number": 18,
+   "pinyin": "Gu",
+   "english": "Work on What Has Been Spoiled",
+   "lines": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "lower": "xun",
+   "upper": "gen",
+   "judgement": "Decay from long neglect. Repair is possible, and it starts with the cause.",
+   "keywords": "hexagram Gu Work on What Has Been Spoiled wind mountain"
+  }
+ },
+ {
+  "id": "hexagram.19",
+  "kind": "hexagram",
+  "name": "19. Approach",
+  "glyph": "䷒",
+  "sort": 19,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Something favourable drawing near.",
+  "body": "Kun over Dui: earth above, lake below.\n\nSomething favourable drawing near. Use it; the eighth month brings misfortune.\n\nThe upper trigram Kun (☷) is the Receptive; the lower trigram Dui (☱) is the Joyous.",
+  "data": {
+   "number": 19,
+   "pinyin": "Lin",
+   "english": "Approach",
+   "lines": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lower": "dui",
+   "upper": "kun",
+   "judgement": "Something favourable drawing near. Use it; the eighth month brings misfortune.",
+   "keywords": "hexagram Lin Approach lake earth"
+  }
+ },
+ {
+  "id": "hexagram.20",
+  "kind": "hexagram",
+  "name": "20. Contemplation",
+  "glyph": "䷓",
+  "sort": 20,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The wind over the earth.",
+  "body": "Xun over Kun: wind above, earth below.\n\nThe wind over the earth. Look, and be looked at - the ruler is also the example.\n\nThe upper trigram Xun (☴) is the Gentle; the lower trigram Kun (☷) is the Receptive.",
+  "data": {
+   "number": 20,
+   "pinyin": "Guan",
+   "english": "Contemplation",
+   "lines": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "lower": "kun",
+   "upper": "xun",
+   "judgement": "The wind over the earth. Look, and be looked at - the ruler is also the example.",
+   "keywords": "hexagram Guan Contemplation earth wind"
+  }
+ },
+ {
+  "id": "hexagram.21",
+  "kind": "hexagram",
+  "name": "21. Biting Through",
+  "glyph": "䷔",
+  "sort": 21,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "An obstruction between the teeth.",
+  "body": "Li over Zhen: fire above, thunder below.\n\nAn obstruction between the teeth. Decisive judgement; penalties applied.\n\nThe upper trigram Li (☲) is the Clinging; the lower trigram Zhen (☳) is the Arousing.",
+  "data": {
+   "number": 21,
+   "pinyin": "Shi He",
+   "english": "Biting Through",
+   "lines": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "lower": "zhen",
+   "upper": "li",
+   "judgement": "An obstruction between the teeth. Decisive judgement; penalties applied.",
+   "keywords": "hexagram Shi He Biting Through thunder fire"
+  }
+ },
+ {
+  "id": "hexagram.22",
+  "kind": "hexagram",
+  "name": "22. Grace",
+  "glyph": "䷕",
+  "sort": 22,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Form and ornament.",
+  "body": "Gen over Li: mountain above, fire below.\n\nForm and ornament. Beautiful, but it settles small matters only.\n\nThe upper trigram Gen (☶) is Keeping Still; the lower trigram Li (☲) is the Clinging.",
+  "data": {
+   "number": 22,
+   "pinyin": "Bi",
+   "english": "Grace",
+   "lines": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "lower": "li",
+   "upper": "gen",
+   "judgement": "Form and ornament. Beautiful, but it settles small matters only.",
+   "keywords": "hexagram Bi Grace fire mountain"
+  }
+ },
+ {
+  "id": "hexagram.23",
+  "kind": "hexagram",
+  "name": "23. Splitting Apart",
+  "glyph": "䷖",
+  "sort": 23,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The house undermined from below.",
+  "body": "Gen over Kun: mountain above, earth below.\n\nThe house undermined from below. Do not act; wait for the turn.\n\nThe upper trigram Gen (☶) is Keeping Still; the lower trigram Kun (☷) is the Receptive.",
+  "data": {
+   "number": 23,
+   "pinyin": "Bo",
+   "english": "Splitting Apart",
+   "lines": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "lower": "kun",
+   "upper": "gen",
+   "judgement": "The house undermined from below. Do not act; wait for the turn.",
+   "keywords": "hexagram Bo Splitting Apart earth mountain"
+  }
+ },
+ {
+  "id": "hexagram.24",
+  "kind": "hexagram",
+  "name": "24. Return",
+  "glyph": "䷗",
+  "sort": 24,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The solstice.",
+  "body": "Kun over Zhen: earth above, thunder below.\n\nThe solstice. The light returns of its own accord; do not force the pace.\n\nThe upper trigram Kun (☷) is the Receptive; the lower trigram Zhen (☳) is the Arousing.",
+  "data": {
+   "number": 24,
+   "pinyin": "Fu",
+   "english": "Return",
+   "lines": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "lower": "zhen",
+   "upper": "kun",
+   "judgement": "The solstice. The light returns of its own accord; do not force the pace.",
+   "keywords": "hexagram Fu Return thunder earth"
+  }
+ },
+ {
+  "id": "hexagram.25",
+  "kind": "hexagram",
+  "name": "25. Innocence",
+  "glyph": "䷘",
+  "sort": 25,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Acting without calculation.",
+  "body": "Qian over Zhen: heaven above, thunder below.\n\nActing without calculation. If you are not innocent, do not act at all.\n\nThe upper trigram Qian (☰) is the Creative; the lower trigram Zhen (☳) is the Arousing.",
+  "data": {
+   "number": 25,
+   "pinyin": "Wu Wang",
+   "english": "Innocence",
+   "lines": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "lower": "zhen",
+   "upper": "qian",
+   "judgement": "Acting without calculation. If you are not innocent, do not act at all.",
+   "keywords": "hexagram Wu Wang Innocence thunder heaven"
+  }
+ },
+ {
+  "id": "hexagram.26",
+  "kind": "hexagram",
+  "name": "26. The Taming Power of the Great",
+  "glyph": "䷙",
+  "sort": 26,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Great force held and stored.",
+  "body": "Gen over Qian: mountain above, heaven below.\n\nGreat force held and stored. Daily renewal of character; cross the great water.\n\nThe upper trigram Gen (☶) is Keeping Still; the lower trigram Qian (☰) is the Creative.",
+  "data": {
+   "number": 26,
+   "pinyin": "Da Chu",
+   "english": "The Taming Power of the Great",
+   "lines": [
+    1,
+    1,
+    1,
+    0,
+    0,
+    1
+   ],
+   "lower": "qian",
+   "upper": "gen",
+   "judgement": "Great force held and stored. Daily renewal of character; cross the great water.",
+   "keywords": "hexagram Da Chu The Taming Power of the Great heaven mountain"
+  }
+ },
+ {
+  "id": "hexagram.27",
+  "kind": "hexagram",
+  "name": "27. The Corners of the Mouth",
+  "glyph": "䷚",
+  "sort": 27,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Nourishment.",
+  "body": "Gen over Zhen: mountain above, thunder below.\n\nNourishment. Watch what you take in, and what words you let out.\n\nThe upper trigram Gen (☶) is Keeping Still; the lower trigram Zhen (☳) is the Arousing.",
+  "data": {
+   "number": 27,
+   "pinyin": "Yi",
+   "english": "The Corners of the Mouth",
+   "lines": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "lower": "zhen",
+   "upper": "gen",
+   "judgement": "Nourishment. Watch what you take in, and what words you let out.",
+   "keywords": "hexagram Yi The Corners of the Mouth thunder mountain"
+  }
+ },
+ {
+  "id": "hexagram.28",
+  "kind": "hexagram",
+  "name": "28. Preponderance of the Great",
+  "glyph": "䷛",
+  "sort": 28,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The ridgepole sags.",
+  "body": "Dui over Xun: lake above, wind below.\n\nThe ridgepole sags. Extraordinary weight in the middle; extraordinary measures.\n\nThe upper trigram Dui (☱) is the Joyous; the lower trigram Xun (☴) is the Gentle.",
+  "data": {
+   "number": 28,
+   "pinyin": "Da Guo",
+   "english": "Preponderance of the Great",
+   "lines": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "lower": "xun",
+   "upper": "dui",
+   "judgement": "The ridgepole sags. Extraordinary weight in the middle; extraordinary measures.",
+   "keywords": "hexagram Da Guo Preponderance of the Great wind lake"
+  }
+ },
+ {
+  "id": "hexagram.29",
+  "kind": "hexagram",
+  "name": "29. The Abysmal",
+  "glyph": "䷜",
+  "sort": 29,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Water repeated: danger upon danger.",
+  "body": "Kan over Kan: water above, water below.\n\nWater repeated: danger upon danger. Flow through it and keep your heart constant.\n\nThe upper trigram Kan (☵) is the Abysmal; the lower trigram Kan (☵) is the Abysmal.",
+  "data": {
+   "number": 29,
+   "pinyin": "Kan",
+   "english": "The Abysmal",
+   "lines": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "lower": "kan",
+   "upper": "kan",
+   "judgement": "Water repeated: danger upon danger. Flow through it and keep your heart constant.",
+   "keywords": "hexagram Kan The Abysmal water water"
+  }
+ },
+ {
+  "id": "hexagram.30",
+  "kind": "hexagram",
+  "name": "30. The Clinging",
+  "glyph": "䷝",
+  "sort": 30,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Fire depends on what it burns.",
+  "body": "Li over Li: fire above, fire below.\n\nFire depends on what it burns. Brightness that must be attached to something.\n\nThe upper trigram Li (☲) is the Clinging; the lower trigram Li (☲) is the Clinging.",
+  "data": {
+   "number": 30,
+   "pinyin": "Li",
+   "english": "The Clinging",
+   "lines": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "lower": "li",
+   "upper": "li",
+   "judgement": "Fire depends on what it burns. Brightness that must be attached to something.",
+   "keywords": "hexagram Li The Clinging fire fire"
+  }
+ },
+ {
+  "id": "hexagram.31",
+  "kind": "hexagram",
+  "name": "31. Influence",
+  "glyph": "䷞",
+  "sort": 31,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Mutual attraction, wooing.",
+  "body": "Dui over Gen: lake above, mountain below.\n\nMutual attraction, wooing. Influence that works by being open, not by pushing.\n\nThe upper trigram Dui (☱) is the Joyous; the lower trigram Gen (☶) is Keeping Still.",
+  "data": {
+   "number": 31,
+   "pinyin": "Xian",
+   "english": "Influence",
+   "lines": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "lower": "gen",
+   "upper": "dui",
+   "judgement": "Mutual attraction, wooing. Influence that works by being open, not by pushing.",
+   "keywords": "hexagram Xian Influence mountain lake"
+  }
+ },
+ {
+  "id": "hexagram.32",
+  "kind": "hexagram",
+  "name": "32. Duration",
+  "glyph": "䷟",
+  "sort": 32,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Marriage, endurance, the enduring form.",
+  "body": "Zhen over Xun: thunder above, wind below.\n\nMarriage, endurance, the enduring form. Stay in your course.\n\nThe upper trigram Zhen (☳) is the Arousing; the lower trigram Xun (☴) is the Gentle.",
+  "data": {
+   "number": 32,
+   "pinyin": "Heng",
+   "english": "Duration",
+   "lines": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "lower": "xun",
+   "upper": "zhen",
+   "judgement": "Marriage, endurance, the enduring form. Stay in your course.",
+   "keywords": "hexagram Heng Duration wind thunder"
+  }
+ },
+ {
+  "id": "hexagram.33",
+  "kind": "hexagram",
+  "name": "33. Retreat",
+  "glyph": "䷠",
+  "sort": 33,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Withdrawal in good order while it is still voluntary.",
+  "body": "Qian over Gen: heaven above, mountain below.\n\nWithdrawal in good order while it is still voluntary. Not flight.\n\nThe upper trigram Qian (☰) is the Creative; the lower trigram Gen (☶) is Keeping Still.",
+  "data": {
+   "number": 33,
+   "pinyin": "Dun",
+   "english": "Retreat",
+   "lines": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lower": "gen",
+   "upper": "qian",
+   "judgement": "Withdrawal in good order while it is still voluntary. Not flight.",
+   "keywords": "hexagram Dun Retreat mountain heaven"
+  }
+ },
+ {
+  "id": "hexagram.34",
+  "kind": "hexagram",
+  "name": "34. The Power of the Great",
+  "glyph": "䷡",
+  "sort": 34,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Great strength, and the risk of ramming the hedge.",
+  "body": "Zhen over Qian: thunder above, heaven below.\n\nGreat strength, and the risk of ramming the hedge. Power without propriety is a trap.\n\nThe upper trigram Zhen (☳) is the Arousing; the lower trigram Qian (☰) is the Creative.",
+  "data": {
+   "number": 34,
+   "pinyin": "Da Zhuang",
+   "english": "The Power of the Great",
+   "lines": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   "lower": "qian",
+   "upper": "zhen",
+   "judgement": "Great strength, and the risk of ramming the hedge. Power without propriety is a trap.",
+   "keywords": "hexagram Da Zhuang The Power of the Great heaven thunder"
+  }
+ },
+ {
+  "id": "hexagram.35",
+  "kind": "hexagram",
+  "name": "35. Progress",
+  "glyph": "䷢",
+  "sort": 35,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The sun rising over the earth.",
+  "body": "Li over Kun: fire above, earth below.\n\nThe sun rising over the earth. Rapid, easy advancement; be generous with it.\n\nThe upper trigram Li (☲) is the Clinging; the lower trigram Kun (☷) is the Receptive.",
+  "data": {
+   "number": 35,
+   "pinyin": "Jin",
+   "english": "Progress",
+   "lines": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "lower": "kun",
+   "upper": "li",
+   "judgement": "The sun rising over the earth. Rapid, easy advancement; be generous with it.",
+   "keywords": "hexagram Jin Progress earth fire"
+  }
+ },
+ {
+  "id": "hexagram.36",
+  "kind": "hexagram",
+  "name": "36. Darkening of the Light",
+  "glyph": "䷣",
+  "sort": 36,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The light wounded and hidden.",
+  "body": "Kun over Li: earth above, fire below.\n\nThe light wounded and hidden. Keep your intent bright and your manner dim.\n\nThe upper trigram Kun (☷) is the Receptive; the lower trigram Li (☲) is the Clinging.",
+  "data": {
+   "number": 36,
+   "pinyin": "Ming Yi",
+   "english": "Darkening of the Light",
+   "lines": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "lower": "li",
+   "upper": "kun",
+   "judgement": "The light wounded and hidden. Keep your intent bright and your manner dim.",
+   "keywords": "hexagram Ming Yi Darkening of the Light fire earth"
+  }
+ },
+ {
+  "id": "hexagram.37",
+  "kind": "hexagram",
+  "name": "37. The Family",
+  "glyph": "䷤",
+  "sort": 37,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Each in their place.",
+  "body": "Xun over Li: wind above, fire below.\n\nEach in their place. Order in the household is the model for order anywhere.\n\nThe upper trigram Xun (☴) is the Gentle; the lower trigram Li (☲) is the Clinging.",
+  "data": {
+   "number": 37,
+   "pinyin": "Jia Ren",
+   "english": "The Family",
+   "lines": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "lower": "li",
+   "upper": "xun",
+   "judgement": "Each in their place. Order in the household is the model for order anywhere.",
+   "keywords": "hexagram Jia Ren The Family fire wind"
+  }
+ },
+ {
+  "id": "hexagram.38",
+  "kind": "hexagram",
+  "name": "38. Opposition",
+  "glyph": "䷥",
+  "sort": 38,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Fire and lake pulling apart.",
+  "body": "Li over Dui: fire above, lake below.\n\nFire and lake pulling apart. In small matters, good fortune; do not force union.\n\nThe upper trigram Li (☲) is the Clinging; the lower trigram Dui (☱) is the Joyous.",
+  "data": {
+   "number": 38,
+   "pinyin": "Kui",
+   "english": "Opposition",
+   "lines": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "lower": "dui",
+   "upper": "li",
+   "judgement": "Fire and lake pulling apart. In small matters, good fortune; do not force union.",
+   "keywords": "hexagram Kui Opposition lake fire"
+  }
+ },
+ {
+  "id": "hexagram.39",
+  "kind": "hexagram",
+  "name": "39. Obstruction",
+  "glyph": "䷦",
+  "sort": 39,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "A mountain before, water behind.",
+  "body": "Kan over Gen: water above, mountain below.\n\nA mountain before, water behind. Turn inward and work on yourself.\n\nThe upper trigram Kan (☵) is the Abysmal; the lower trigram Gen (☶) is Keeping Still.",
+  "data": {
+   "number": 39,
+   "pinyin": "Jian",
+   "english": "Obstruction",
+   "lines": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "lower": "gen",
+   "upper": "kan",
+   "judgement": "A mountain before, water behind. Turn inward and work on yourself.",
+   "keywords": "hexagram Jian Obstruction mountain water"
+  }
+ },
+ {
+  "id": "hexagram.40",
+  "kind": "hexagram",
+  "name": "40. Deliverance",
+  "glyph": "䷧",
+  "sort": 40,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The storm breaks and the tension releases.",
+  "body": "Zhen over Kan: thunder above, water below.\n\nThe storm breaks and the tension releases. Forgive quickly, return to ordinary life.\n\nThe upper trigram Zhen (☳) is the Arousing; the lower trigram Kan (☵) is the Abysmal.",
+  "data": {
+   "number": 40,
+   "pinyin": "Xie",
+   "english": "Deliverance",
+   "lines": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "lower": "kan",
+   "upper": "zhen",
+   "judgement": "The storm breaks and the tension releases. Forgive quickly, return to ordinary life.",
+   "keywords": "hexagram Xie Deliverance water thunder"
+  }
+ },
+ {
+  "id": "hexagram.41",
+  "kind": "hexagram",
+  "name": "41. Decrease",
+  "glyph": "䷨",
+  "sort": 41,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Reduction below to add above.",
+  "body": "Gen over Dui: mountain above, lake below.\n\nReduction below to add above. Simple sincerity is enough of an offering.\n\nThe upper trigram Gen (☶) is Keeping Still; the lower trigram Dui (☱) is the Joyous.",
+  "data": {
+   "number": 41,
+   "pinyin": "Sun",
+   "english": "Decrease",
+   "lines": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "lower": "dui",
+   "upper": "gen",
+   "judgement": "Reduction below to add above. Simple sincerity is enough of an offering.",
+   "keywords": "hexagram Sun Decrease lake mountain"
+  }
+ },
+ {
+  "id": "hexagram.42",
+  "kind": "hexagram",
+  "name": "42. Increase",
+  "glyph": "䷩",
+  "sort": 42,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Reduction above to add below.",
+  "body": "Xun over Zhen: wind above, thunder below.\n\nReduction above to add below. A time to move and to cross the great water.\n\nThe upper trigram Xun (☴) is the Gentle; the lower trigram Zhen (☳) is the Arousing.",
+  "data": {
+   "number": 42,
+   "pinyin": "Yi",
+   "english": "Increase",
+   "lines": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "lower": "zhen",
+   "upper": "xun",
+   "judgement": "Reduction above to add below. A time to move and to cross the great water.",
+   "keywords": "hexagram Yi Increase thunder wind"
+  }
+ },
+ {
+  "id": "hexagram.43",
+  "kind": "hexagram",
+  "name": "43. Breakthrough",
+  "glyph": "䷪",
+  "sort": 43,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "A resolute break, announced openly at court.",
+  "body": "Dui over Qian: lake above, heaven below.\n\nA resolute break, announced openly at court. No weapons; the truth is the weapon.\n\nThe upper trigram Dui (☱) is the Joyous; the lower trigram Qian (☰) is the Creative.",
+  "data": {
+   "number": 43,
+   "pinyin": "Guai",
+   "english": "Breakthrough",
+   "lines": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "lower": "qian",
+   "upper": "dui",
+   "judgement": "A resolute break, announced openly at court. No weapons; the truth is the weapon.",
+   "keywords": "hexagram Guai Breakthrough heaven lake"
+  }
+ },
+ {
+  "id": "hexagram.44",
+  "kind": "hexagram",
+  "name": "44. Coming to Meet",
+  "glyph": "䷫",
+  "sort": 44,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Something weak arriving among the strong.",
+  "body": "Qian over Xun: heaven above, wind below.\n\nSomething weak arriving among the strong. Do not marry this maiden.\n\nThe upper trigram Qian (☰) is the Creative; the lower trigram Xun (☴) is the Gentle.",
+  "data": {
+   "number": 44,
+   "pinyin": "Gou",
+   "english": "Coming to Meet",
+   "lines": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "lower": "xun",
+   "upper": "qian",
+   "judgement": "Something weak arriving among the strong. Do not marry this maiden.",
+   "keywords": "hexagram Gou Coming to Meet wind heaven"
+  }
+ },
+ {
+  "id": "hexagram.45",
+  "kind": "hexagram",
+  "name": "45. Gathering Together",
+  "glyph": "䷬",
+  "sort": 45,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Assembly around a centre.",
+  "body": "Dui over Kun: lake above, earth below.\n\nAssembly around a centre. Great offerings, and someone to preside.\n\nThe upper trigram Dui (☱) is the Joyous; the lower trigram Kun (☷) is the Receptive.",
+  "data": {
+   "number": 45,
+   "pinyin": "Cui",
+   "english": "Gathering Together",
+   "lines": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   "lower": "kun",
+   "upper": "dui",
+   "judgement": "Assembly around a centre. Great offerings, and someone to preside.",
+   "keywords": "hexagram Cui Gathering Together earth lake"
+  }
+ },
+ {
+  "id": "hexagram.46",
+  "kind": "hexagram",
+  "name": "46. Pushing Upward",
+  "glyph": "䷭",
+  "sort": 46,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "A tree growing in earth.",
+  "body": "Kun over Xun: earth above, wind below.\n\nA tree growing in earth. Steady ascent by small, unforced steps.\n\nThe upper trigram Kun (☷) is the Receptive; the lower trigram Xun (☴) is the Gentle.",
+  "data": {
+   "number": 46,
+   "pinyin": "Sheng",
+   "english": "Pushing Upward",
+   "lines": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "lower": "xun",
+   "upper": "kun",
+   "judgement": "A tree growing in earth. Steady ascent by small, unforced steps.",
+   "keywords": "hexagram Sheng Pushing Upward wind earth"
+  }
+ },
+ {
+  "id": "hexagram.47",
+  "kind": "hexagram",
+  "name": "47. Oppression",
+  "glyph": "䷮",
+  "sort": 47,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Exhaustion, a lake with no water.",
+  "body": "Dui over Kan: lake above, water below.\n\nExhaustion, a lake with no water. Say little; words are not believed now.\n\nThe upper trigram Dui (☱) is the Joyous; the lower trigram Kan (☵) is the Abysmal.",
+  "data": {
+   "number": 47,
+   "pinyin": "Kun",
+   "english": "Oppression",
+   "lines": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "lower": "kan",
+   "upper": "dui",
+   "judgement": "Exhaustion, a lake with no water. Say little; words are not believed now.",
+   "keywords": "hexagram Kun Oppression water lake"
+  }
+ },
+ {
+  "id": "hexagram.48",
+  "kind": "hexagram",
+  "name": "48. The Well",
+  "glyph": "䷯",
+  "sort": 48,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The town moves, the well does not.",
+  "body": "Kan over Xun: water above, wind below.\n\nThe town moves, the well does not. What is essential is common and inexhaustible.\n\nThe upper trigram Kan (☵) is the Abysmal; the lower trigram Xun (☴) is the Gentle.",
+  "data": {
+   "number": 48,
+   "pinyin": "Jing",
+   "english": "The Well",
+   "lines": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0
+   ],
+   "lower": "xun",
+   "upper": "kan",
+   "judgement": "The town moves, the well does not. What is essential is common and inexhaustible.",
+   "keywords": "hexagram Jing The Well wind water"
+  }
+ },
+ {
+  "id": "hexagram.49",
+  "kind": "hexagram",
+  "name": "49. Revolution",
+  "glyph": "䷰",
+  "sort": 49,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Moulting.",
+  "body": "Dui over Li: lake above, fire below.\n\nMoulting. Change believed only after it is accomplished; the time must be right.\n\nThe upper trigram Dui (☱) is the Joyous; the lower trigram Li (☲) is the Clinging.",
+  "data": {
+   "number": 49,
+   "pinyin": "Ge",
+   "english": "Revolution",
+   "lines": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   "lower": "li",
+   "upper": "dui",
+   "judgement": "Moulting. Change believed only after it is accomplished; the time must be right.",
+   "keywords": "hexagram Ge Revolution fire lake"
+  }
+ },
+ {
+  "id": "hexagram.50",
+  "kind": "hexagram",
+  "name": "50. The Cauldron",
+  "glyph": "䷱",
+  "sort": 50,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The vessel of transformation.",
+  "body": "Li over Xun: fire above, wind below.\n\nThe vessel of transformation. Nourishing the worthy; consecrated work.\n\nThe upper trigram Li (☲) is the Clinging; the lower trigram Xun (☴) is the Gentle.",
+  "data": {
+   "number": 50,
+   "pinyin": "Ding",
+   "english": "The Cauldron",
+   "lines": [
+    0,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "lower": "xun",
+   "upper": "li",
+   "judgement": "The vessel of transformation. Nourishing the worthy; consecrated work.",
+   "keywords": "hexagram Ding The Cauldron wind fire"
+  }
+ },
+ {
+  "id": "hexagram.51",
+  "kind": "hexagram",
+  "name": "51. The Arousing",
+  "glyph": "䷲",
+  "sort": 51,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Thunder repeated: shock.",
+  "body": "Zhen over Zhen: thunder above, thunder below.\n\nThunder repeated: shock. Terror for a hundred miles, and the sacrificial spoon not dropped.\n\nThe upper trigram Zhen (☳) is the Arousing; the lower trigram Zhen (☳) is the Arousing.",
+  "data": {
+   "number": 51,
+   "pinyin": "Zhen",
+   "english": "The Arousing",
+   "lines": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "lower": "zhen",
+   "upper": "zhen",
+   "judgement": "Thunder repeated: shock. Terror for a hundred miles, and the sacrificial spoon not dropped.",
+   "keywords": "hexagram Zhen The Arousing thunder thunder"
+  }
+ },
+ {
+  "id": "hexagram.52",
+  "kind": "hexagram",
+  "name": "52. Keeping Still",
+  "glyph": "䷳",
+  "sort": 52,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Mountain on mountain.",
+  "body": "Gen over Gen: mountain above, mountain below.\n\nMountain on mountain. Stillness of the back, so that the self is not felt.\n\nThe upper trigram Gen (☶) is Keeping Still; the lower trigram Gen (☶) is Keeping Still.",
+  "data": {
+   "number": 52,
+   "pinyin": "Gen",
+   "english": "Keeping Still",
+   "lines": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+   ],
+   "lower": "gen",
+   "upper": "gen",
+   "judgement": "Mountain on mountain. Stillness of the back, so that the self is not felt.",
+   "keywords": "hexagram Gen Keeping Still mountain mountain"
+  }
+ },
+ {
+  "id": "hexagram.53",
+  "kind": "hexagram",
+  "name": "53. Development",
+  "glyph": "䷴",
+  "sort": 53,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Gradual progress, like a tree on a mountain.",
+  "body": "Xun over Gen: wind above, mountain below.\n\nGradual progress, like a tree on a mountain. The wild goose approaches by stages.\n\nThe upper trigram Xun (☴) is the Gentle; the lower trigram Gen (☶) is Keeping Still.",
+  "data": {
+   "number": 53,
+   "pinyin": "Jian",
+   "english": "Development",
+   "lines": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "lower": "gen",
+   "upper": "xun",
+   "judgement": "Gradual progress, like a tree on a mountain. The wild goose approaches by stages.",
+   "keywords": "hexagram Jian Development mountain wind"
+  }
+ },
+ {
+  "id": "hexagram.54",
+  "kind": "hexagram",
+  "name": "54. The Marrying Maiden",
+  "glyph": "䷵",
+  "sort": 54,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Entering a relationship from a weak position.",
+  "body": "Zhen over Dui: thunder above, lake below.\n\nEntering a relationship from a weak position. Undertakings bring misfortune.\n\nThe upper trigram Zhen (☳) is the Arousing; the lower trigram Dui (☱) is the Joyous.",
+  "data": {
+   "number": 54,
+   "pinyin": "Gui Mei",
+   "english": "The Marrying Maiden",
+   "lines": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "lower": "dui",
+   "upper": "zhen",
+   "judgement": "Entering a relationship from a weak position. Undertakings bring misfortune.",
+   "keywords": "hexagram Gui Mei The Marrying Maiden lake thunder"
+  }
+ },
+ {
+  "id": "hexagram.55",
+  "kind": "hexagram",
+  "name": "55. Abundance",
+  "glyph": "䷶",
+  "sort": 55,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The sun at noon - full, and therefore beginning to decline.",
+  "body": "Zhen over Li: thunder above, fire below.\n\nThe sun at noon - full, and therefore beginning to decline. Be like the sun anyway.\n\nThe upper trigram Zhen (☳) is the Arousing; the lower trigram Li (☲) is the Clinging.",
+  "data": {
+   "number": 55,
+   "pinyin": "Feng",
+   "english": "Abundance",
+   "lines": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "lower": "li",
+   "upper": "zhen",
+   "judgement": "The sun at noon - full, and therefore beginning to decline. Be like the sun anyway.",
+   "keywords": "hexagram Feng Abundance fire thunder"
+  }
+ },
+ {
+  "id": "hexagram.56",
+  "kind": "hexagram",
+  "name": "56. The Wanderer",
+  "glyph": "䷷",
+  "sort": 56,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "A stranger with no standing.",
+  "body": "Li over Gen: fire above, mountain below.\n\nA stranger with no standing. Reserve, courtesy, and small good fortune.\n\nThe upper trigram Li (☲) is the Clinging; the lower trigram Gen (☶) is Keeping Still.",
+  "data": {
+   "number": 56,
+   "pinyin": "Lu",
+   "english": "The Wanderer",
+   "lines": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "lower": "gen",
+   "upper": "li",
+   "judgement": "A stranger with no standing. Reserve, courtesy, and small good fortune.",
+   "keywords": "hexagram Lu The Wanderer mountain fire"
+  }
+ },
+ {
+  "id": "hexagram.57",
+  "kind": "hexagram",
+  "name": "57. The Gentle",
+  "glyph": "䷸",
+  "sort": 57,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Wind repeated: penetrating influence that works by not stopping.",
+  "body": "Xun over Xun: wind above, wind below.\n\nWind repeated: penetrating influence that works by not stopping.\n\nThe upper trigram Xun (☴) is the Gentle; the lower trigram Xun (☴) is the Gentle.",
+  "data": {
+   "number": 57,
+   "pinyin": "Xun",
+   "english": "The Gentle",
+   "lines": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "lower": "xun",
+   "upper": "xun",
+   "judgement": "Wind repeated: penetrating influence that works by not stopping.",
+   "keywords": "hexagram Xun The Gentle wind wind"
+  }
+ },
+ {
+  "id": "hexagram.58",
+  "kind": "hexagram",
+  "name": "58. The Joyous",
+  "glyph": "䷹",
+  "sort": 58,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Lake on lake.",
+  "body": "Dui over Dui: lake above, lake below.\n\nLake on lake. Gladness that is shared, and that comes from within.\n\nThe upper trigram Dui (☱) is the Joyous; the lower trigram Dui (☱) is the Joyous.",
+  "data": {
+   "number": 58,
+   "pinyin": "Dui",
+   "english": "The Joyous",
+   "lines": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    0
+   ],
+   "lower": "dui",
+   "upper": "dui",
+   "judgement": "Lake on lake. Gladness that is shared, and that comes from within.",
+   "keywords": "hexagram Dui The Joyous lake lake"
+  }
+ },
+ {
+  "id": "hexagram.59",
+  "kind": "hexagram",
+  "name": "59. Dispersion",
+  "glyph": "䷺",
+  "sort": 59,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Wind over water, dissolving the ice of egotism.",
+  "body": "Xun over Kan: wind above, water below.\n\nWind over water, dissolving the ice of egotism. Scatter what has hardened.\n\nThe upper trigram Xun (☴) is the Gentle; the lower trigram Kan (☵) is the Abysmal.",
+  "data": {
+   "number": 59,
+   "pinyin": "Huan",
+   "english": "Dispersion",
+   "lines": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "lower": "kan",
+   "upper": "xun",
+   "judgement": "Wind over water, dissolving the ice of egotism. Scatter what has hardened.",
+   "keywords": "hexagram Huan Dispersion water wind"
+  }
+ },
+ {
+  "id": "hexagram.60",
+  "kind": "hexagram",
+  "name": "60. Limitation",
+  "glyph": "䷻",
+  "sort": 60,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The joints of the bamboo.",
+  "body": "Kan over Dui: water above, lake below.\n\nThe joints of the bamboo. Measure - but galling limitation must not persist.\n\nThe upper trigram Kan (☵) is the Abysmal; the lower trigram Dui (☱) is the Joyous.",
+  "data": {
+   "number": 60,
+   "pinyin": "Jie",
+   "english": "Limitation",
+   "lines": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "lower": "dui",
+   "upper": "kan",
+   "judgement": "The joints of the bamboo. Measure - but galling limitation must not persist.",
+   "keywords": "hexagram Jie Limitation lake water"
+  }
+ },
+ {
+  "id": "hexagram.61",
+  "kind": "hexagram",
+  "name": "61. Inner Truth",
+  "glyph": "䷼",
+  "sort": 61,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Sincerity that reaches even pigs and fishes.",
+  "body": "Xun over Dui: wind above, lake below.\n\nSincerity that reaches even pigs and fishes. An empty centre, open to the other.\n\nThe upper trigram Xun (☴) is the Gentle; the lower trigram Dui (☱) is the Joyous.",
+  "data": {
+   "number": 61,
+   "pinyin": "Zhong Fu",
+   "english": "Inner Truth",
+   "lines": [
+    1,
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "lower": "dui",
+   "upper": "xun",
+   "judgement": "Sincerity that reaches even pigs and fishes. An empty centre, open to the other.",
+   "keywords": "hexagram Zhong Fu Inner Truth lake wind"
+  }
+ },
+ {
+  "id": "hexagram.62",
+  "kind": "hexagram",
+  "name": "62. Preponderance of the Small",
+  "glyph": "䷽",
+  "sort": 62,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "The bird should fly down, not up.",
+  "body": "Zhen over Gen: thunder above, mountain below.\n\nThe bird should fly down, not up. Attend to small things; do not attempt the great.\n\nThe upper trigram Zhen (☳) is the Arousing; the lower trigram Gen (☶) is Keeping Still.",
+  "data": {
+   "number": 62,
+   "pinyin": "Xiao Guo",
+   "english": "Preponderance of the Small",
+   "lines": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "lower": "gen",
+   "upper": "zhen",
+   "judgement": "The bird should fly down, not up. Attend to small things; do not attempt the great.",
+   "keywords": "hexagram Xiao Guo Preponderance of the Small mountain thunder"
+  }
+ },
+ {
+  "id": "hexagram.63",
+  "kind": "hexagram",
+  "name": "63. After Completion",
+  "glyph": "䷾",
+  "sort": 63,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Everything in its place, and therefore about to fall out of it.",
+  "body": "Kan over Li: water above, fire below.\n\nEverything in its place, and therefore about to fall out of it. Order at its peak.\n\nThe upper trigram Kan (☵) is the Abysmal; the lower trigram Li (☲) is the Clinging.",
+  "data": {
+   "number": 63,
+   "pinyin": "Ji Ji",
+   "english": "After Completion",
+   "lines": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "lower": "li",
+   "upper": "kan",
+   "judgement": "Everything in its place, and therefore about to fall out of it. Order at its peak.",
+   "keywords": "hexagram Ji Ji After Completion fire water"
+  }
+ },
+ {
+  "id": "hexagram.64",
+  "kind": "hexagram",
+  "name": "64. Before Completion",
+  "glyph": "䷿",
+  "sort": 64,
+  "tradition": "I Ching (Zhou Yi)",
+  "summary": "Almost across, and the little fox wets its tail.",
+  "body": "Li over Kan: fire above, water below.\n\nAlmost across, and the little fox wets its tail. Not finished; be careful at the end.\n\nThe upper trigram Li (☲) is the Clinging; the lower trigram Kan (☵) is the Abysmal.",
+  "data": {
+   "number": 64,
+   "pinyin": "Wei Ji",
+   "english": "Before Completion",
+   "lines": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "lower": "kan",
+   "upper": "li",
+   "judgement": "Almost across, and the little fox wets its tail. Not finished; be careful at the end.",
+   "keywords": "hexagram Wei Ji Before Completion water fire"
+  }
+ }
+]
