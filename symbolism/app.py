@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from symbolism.core import db, seed
 from symbolism.core.layout import chip, card, kind_label, page, section
 from symbolism.core.web import Response, Router, esc, redirect, serve
-from symbolism.modules import geometry, iching, runes, sigil, tarot, tree
+from symbolism.modules import almanac, geometry, iching, numbers, runes, sigil, tarot, tree
 
 router = Router()
 
@@ -318,7 +318,7 @@ def static_file(req):
         return Response(handle.read(), content_type="%s; charset=utf-8" % ctype)
 
 
-for module in (tarot, iching, runes, tree, sigil, geometry):
+for module in (tarot, iching, runes, tree, sigil, geometry, almanac, numbers):
     module.register(router, conn)
 
 
