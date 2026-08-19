@@ -5,6 +5,9 @@ more.  Keeping this dependency-free means the whole project runs with a
 bare `python3` on any machine.
 """
 
+import base64
+import binascii
+import hmac
 import html as _html
 import json
 import re
@@ -71,11 +74,14 @@ class Router:
         body = urllib.parse.parse_qs(body_bytes.decode("utf-8")) if body_bytes else {}
 
         allowed = False
+        # A route registered for GET answers HEAD too - the handler suppresses
+        # the body, so the headers are identical, which is what HEAD is for.
+        wanted = "GET" if method == "HEAD" else method
         for regex, methods, fn in self.routes:
             match = regex.match(path)
             if not match:
                 continue
-            if method not in methods:
+            if wanted not in methods:
                 allowed = True
                 continue
             params = {k: urllib.parse.unquote(v) for k, v in match.groupdict().items()}
@@ -86,11 +92,37 @@ class Router:
         return None
 
 
-def serve(router, not_found, host="127.0.0.1", port=8733, on_start=None):
+def serve(router, not_found, host="127.0.0.1", port=8733, on_start=None,
+          password=None):
     class Handler(BaseHTTPRequestHandler):
         server_version = "Symbolism"
 
+        def _authorised(self):
+            """HTTP Basic, compared in constant time. Any username is accepted -
+            there is one user, and the secret is the password."""
+            header = self.headers.get("Authorization", "")
+            if not header.startswith("Basic "):
+                return False
+            try:
+                decoded = base64.b64decode(header[6:], validate=True).decode("utf-8")
+            except (binascii.Error, UnicodeDecodeError):
+                return False
+            _, _, supplied = decoded.partition(":")
+            return hmac.compare_digest(supplied, password)
+
+        def _challenge(self):
+            body = b"Symbolism is locked."
+            self.send_response(401)
+            self.send_header("WWW-Authenticate", 'Basic realm="Symbolism", charset="UTF-8"')
+            self.send_header("Content-Type", "text/plain; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
         def _run(self, method):
+            if password and not self._authorised():
+                self._challenge()
+                return
             length = int(self.headers.get("Content-Length") or 0)
             raw = self.rfile.read(length) if length else b""
             try:
@@ -120,10 +152,16 @@ def serve(router, not_found, host="127.0.0.1", port=8733, on_start=None):
         def do_POST(self):
             self._run("POST")
 
+        def do_HEAD(self):
+            # _run already suppresses the body for HEAD; without this method
+            # BaseHTTPRequestHandler answers 501 and header checks mislead.
+            self._run("HEAD")
+
         def log_message(self, fmt, *args):
             pass  # the console is for the app, not the access log
 
     httpd = ThreadingHTTPServer((host, port), Handler)
+    httpd.allow_reuse_address = True
     if on_start:
         on_start(host, port)
     try:

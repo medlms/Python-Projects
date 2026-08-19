@@ -1,0 +1,6 @@
+**/__pycache__/
+**/*.pyc
+symbolism/symbolism.db
+symbolism/tests/
+tools/
+.git/

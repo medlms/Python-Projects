@@ -307,21 +307,68 @@ you can weigh it yourself.</p>"""
 
 # --- static ----------------------------------------------------------------
 
-@router.route("/static/<name>")
-def static_file(req):
-    name = os.path.basename(req.params["name"])
+TEXT_TYPES = {
+    ".css": "text/css",
+    ".js": "text/javascript",
+    ".svg": "image/svg+xml",
+    ".webmanifest": "application/manifest+json",
+    ".json": "application/json",
+}
+BINARY_TYPES = {".png": "image/png", ".ico": "image/x-icon"}
+
+
+def _send_static(name, extra_headers=None):
+    name = os.path.basename(name)
     path = os.path.join(STATIC, name)
     if not os.path.isfile(path):
         return None
-    types = {".css": "text/css", ".svg": "image/svg+xml", ".js": "text/javascript"}
-    ctype = types.get(os.path.splitext(name)[1], "application/octet-stream")
+    suffix = os.path.splitext(name)[1]
     with open(path, "rb") as handle:
-        return Response(handle.read(), content_type="%s; charset=utf-8" % ctype)
+        body = handle.read()
+    if suffix in BINARY_TYPES:
+        ctype = BINARY_TYPES[suffix]
+    else:
+        ctype = "%s; charset=utf-8" % TEXT_TYPES.get(suffix, "application/octet-stream")
+    return Response(body, content_type=ctype, headers=extra_headers)
+
+
+@router.route("/static/<name>")
+def static_file(req):
+    return _send_static(req.params["name"])
+
+
+@router.route("/sw.js")
+def service_worker(req):
+    # Served from the root so its scope covers every page.
+    return _send_static("sw.js", {"Service-Worker-Allowed": "/", "Cache-Control": "no-cache"})
+
+
+@router.route("/manifest.webmanifest")
+def manifest(req):
+    return _send_static("manifest.webmanifest")
+
+
+@router.route("/favicon.ico")
+def favicon(req):
+    return _send_static("icon-192.png")
 
 
 for module in (tarot, iching, runes, tree, sigil, geometry, almanac, numbers,
                journal):
     module.register(router, conn)
+
+
+def local_address():
+    """This machine's address on the local network, for reaching it from a phone."""
+    import socket
+    probe = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    try:
+        probe.connect(("10.255.255.255", 1))   # no packets are sent
+        return probe.getsockname()[0]
+    except OSError:
+        return None
+    finally:
+        probe.close()
 
 
 def not_found():
@@ -341,16 +388,46 @@ def main():
     c.close()
 
     port = 8733
+    host = "127.0.0.1"
     for i, arg in enumerate(sys.argv):
         if arg == "--port" and i + 1 < len(sys.argv):
             port = int(sys.argv[i + 1])
+        if arg == "--host" and i + 1 < len(sys.argv):
+            host = sys.argv[i + 1]
+        if arg == "--lan":
+            host = "0.0.0.0"
 
-    def announce(host, p):
-        print("\n  ☉  Symbolism is open at http://%s:%d" % (host, p))
+    password = os.environ.get("SYMBOLISM_PASSWORD") or None
+
+    # Binding beyond loopback puts the journal on a network. Make that a
+    # deliberate act rather than something that happens by default.
+    public = host not in ("127.0.0.1", "localhost", "::1")
+    if public and not password and "--i-know-this-is-public" not in sys.argv:
+        print("\n  Refusing to serve on %s without a password.\n" % host)
+        print("  The journal would be readable by anyone who can reach this machine.")
+        print("  Either set one:\n")
+        print("      SYMBOLISM_PASSWORD=something-long python3 symbolism/app.py --lan\n")
+        print("  or, on a network you trust, say so explicitly:\n")
+        print("      python3 symbolism/app.py --lan --i-know-this-is-public\n")
+        return 1
+
+    def announce(bound, p):
+        print("\n  ☉  Symbolism is open at http://127.0.0.1:%d" % p)
+        if bound == "0.0.0.0":
+            address = local_address()
+            if address:
+                print("     On this network:   http://%s:%d" % (address, p))
+                print("     Open that on a phone on the same wi-fi, then use the")
+                print("     browser's \"Add to Home Screen\".")
+        if password:
+            print("     Password required. Any username; the password is the secret.")
+        elif public:
+            print("     Open to this network, with no password.")
         print("     Ctrl-C to close the book.\n")
 
-    serve(router, not_found, port=port, on_start=announce)
+    serve(router, not_found, host=host, port=port, on_start=announce, password=password)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main() or 0)

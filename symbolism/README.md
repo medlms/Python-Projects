@@ -21,10 +21,29 @@ runs anywhere `python3` does. The database is built on first launch.
 ```sh
 python3 symbolism/app.py --reseed      # rebuild reference data after editing data/
 python3 symbolism/app.py --port 9000   # serve somewhere else
-python3 -m symbolism.tests.run_all     # run all 215 checks
+python3 symbolism/app.py --lan         # reachable from a phone on the same wi-fi
+python3 -m symbolism.tests.run_all     # run all 244 checks
 ```
 
 Re-seeding rebuilds the reference tables only. It never touches your journal.
+
+## On a phone
+
+The app installs to a home screen as a normal-looking app — its own icon, no
+address bar, and long-press shortcuts to a tarot draw, a coin cast, the journal
+and the current planetary hour. It can run on the phone itself with no computer
+involved. See **[INSTALL-ON-PHONE.md](INSTALL-ON-PHONE.md)**.
+
+Binding beyond `127.0.0.1` needs a password, because the journal would otherwise
+be readable by anyone who can reach the machine:
+
+```sh
+SYMBOLISM_PASSWORD=something-long python3 symbolism/app.py --lan
+```
+
+The app refuses to start on a public interface without one, unless you pass
+`--i-know-this-is-public` to say you meant it. `SYMBOLISM_DB` points the database
+at a persistent volume when deploying.
 
 ## What is in it
 
@@ -101,7 +120,7 @@ symbolism/
     sigil.py geometry.py
     astro.py almanac.py numbers.py
     journal.py
-  tests/              215 checks in five suites
+  tests/              244 checks in six suites
 ```
 
 ## Adding to the graph

@@ -10,7 +10,12 @@ import json
 import os
 import sqlite3
 
-DB_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "symbolism.db")
+# SYMBOLISM_DB lets a deployment point the journal at a persistent volume,
+# since a container's own disk is usually wiped on redeploy.
+DB_PATH = os.environ.get(
+    "SYMBOLISM_DB",
+    os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "symbolism.db"),
+)
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS sources (

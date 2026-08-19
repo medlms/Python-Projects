@@ -528,3 +528,26 @@ form.stack.inline { margin: 26px 0 8px; }
 form.stack.inline .row > div:last-child button { margin-top: 0; }
 button.danger { border-color: var(--line); color: var(--ink-faint); }
 button.danger:hover { background: #5a2020; border-color: #7a3030; color: var(--ink); }
+
+/* --- installed as an app ------------------------------------------------ */
+
+/* Keep content clear of the notch and the home indicator when iOS runs the
+   page standalone, where there is no browser chrome to do it for us. */
+body {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+.top { padding-top: calc(18px + env(safe-area-inset-top)); }
+footer { padding-bottom: calc(48px + env(safe-area-inset-bottom)); }
+
+@media (display-mode: standalone) {
+  /* No address bar to go back with, so the nav has to carry more weight. */
+  .nav { position: sticky; top: 0; z-index: 10; }
+}
+
+/* Touch targets: the chips and nav are the main way around the app. */
+@media (pointer: coarse) {
+  .nav a { padding: 13px 15px; }
+  .chip { padding: 9px 14px; }
+  .results a { padding: 16px 4px; }
+}

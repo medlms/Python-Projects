@@ -2,7 +2,8 @@
 
 import sys
 
-from . import test_almanac, test_core, test_divination, test_journal, test_workshop
+from . import (test_almanac, test_core, test_divination, test_journal,
+               test_serving, test_workshop)
 
 SUITES = [
     ("core", test_core),
@@ -10,6 +11,7 @@ SUITES = [
     ("workshop", test_workshop),
     ("almanac", test_almanac),
     ("journal", test_journal),
+    ("serving", test_serving),
 ]
 
 

@@ -29,9 +29,18 @@ def page(title, content, active="", subtitle=""):
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>%s &middot; Symbolism</title>
 <link rel="stylesheet" href="/static/style.css">
+<link rel="manifest" href="/static/manifest.webmanifest">
+<meta name="theme-color" content="#12100e">
+<meta name="description" content="A cross-referenced reference to the symbols of the mystical traditions, and to where they disagree.">
+<link rel="icon" href="/static/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Symbolism">
 </head>
 <body>
 <header class="top">
@@ -50,6 +59,14 @@ def page(title, content, active="", subtitle=""):
      Every correspondence names the source that asserted it &mdash; the systems
      disagree, and the disagreements are the interesting part.</p>
 </footer>
+<script>
+// Only registers where the browser allows it - HTTPS, or localhost.
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("/sw.js", { scope: "/" });
+  });
+}
+</script>
 </body>
 </html>""" % (esc(title), nav, head, content)
 
