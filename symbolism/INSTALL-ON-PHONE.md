@@ -3,10 +3,6 @@
 The app is a small web server, so a phone reaches it through a browser and then
 keeps it as a home-screen app. There are three routes. Pick by what you have.
 
-> **The app is on the branch `claude/symbolism-app-expansion-kk5dd5`, not on
-> `main`.** Every command below checks it out. Merge the branch into `main` and
-> you can drop the branch name from all of them.
-
 Once it is open in the phone browser, the last step is the same everywhere:
 
 - **iPhone (Safari):** Share button → **Add to Home Screen**.
@@ -30,14 +26,10 @@ itself. This is the most private option: nothing ever leaves the handset.
 
    ```sh
    pkg update && pkg install python git
-   git clone -b claude/symbolism-app-expansion-kk5dd5 \
-       https://github.com/medlms/Python-Projects
+   git clone https://github.com/medlms/Python-Projects
    cd Python-Projects
    python symbolism/app.py
    ```
-
-   The `-b` matters. The app lives on that branch; a plain `git clone` fetches
-   `main`, which does not have it yet, and nothing will run.
 
 3. Open Chrome on the same phone and go to **http://127.0.0.1:8733**.
 4. Install it to the home screen as above.
@@ -55,13 +47,11 @@ background if you want it always on.
    ```sh
    lg2 clone https://github.com/medlms/Python-Projects
    cd Python-Projects
-   lg2 checkout claude/symbolism-app-expansion-kk5dd5
    python3 symbolism/app.py
    ```
 
-   (`lg2` is a-Shell's built-in git. If it is missing, download the branch zip
-   in Safari and use `unzip` instead — the branch matters: `main` does not have
-   the app yet.)
+   (`lg2` is a-Shell's built-in git. If it is missing, download the repo zip in
+   Safari and use `unzip` instead.)
 3. Open Safari on **http://127.0.0.1:8733** and add to the home screen.
 
 iOS suspends backgrounded apps, so a-Shell must stay in the foreground or be
