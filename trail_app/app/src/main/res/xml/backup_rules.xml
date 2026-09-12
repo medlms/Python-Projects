@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="trail.db" />
+    <!-- Offline tiles are large and re-downloadable; backing up gigabytes of
+         map to the user's cloud quota would be rude and slow. -->
+    <exclude domain="database" path="mbgl-offline.db" />
+    <exclude domain="cache" path="." />
+</full-backup-content>

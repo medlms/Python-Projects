@@ -315,6 +315,16 @@ interface SafetyDao {
 
     @Query("SELECT * FROM alerts WHERE lifelineId = :lifelineId ORDER BY raisedAt DESC")
     fun alertsFor(lifelineId: Long): Flow<List<AlertEntity>>
+
+    /**
+     * One-shot read of the alarms already raised for a lifeline.
+     *
+     * The dead-man switch checks this before raising, so a worker that runs
+     * every fifteen minutes does not send the same "no movement" message four
+     * times an hour to someone already worried.
+     */
+    @Query("SELECT * FROM alerts WHERE lifelineId = :lifelineId ORDER BY raisedAt DESC")
+    suspend fun alertsForSync(lifelineId: Long): List<AlertEntity>
 }
 
 @Dao

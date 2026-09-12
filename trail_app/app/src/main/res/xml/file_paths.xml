@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Exported GPX is handed to other apps through a content URI rather than
+         a file path, so a share never needs storage permission. -->
+    <cache-path name="exports" path="exports/" />
+    <files-path name="photos" path="waypoint_photos/" />
+</paths>
